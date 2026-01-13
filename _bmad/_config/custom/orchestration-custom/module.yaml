@@ -1,0 +1,4 @@
+code: orchestration-custom
+name: "Orchestration-Custom: Stand Alone Custom Agent for Polyrepos"
+default_selected: true
+type: unitary

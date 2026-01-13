@@ -1,0 +1,12 @@
+installation:
+  version: 6.0.0-alpha.23
+  installDate: 2026-01-13T23:23:25.443Z
+  lastUpdated: 2026-01-13T23:23:25.443Z
+modules:
+  - core
+  - bmb
+  - bmm
+  - cis
+  - orchestration-custom
+ides:
+  - claude-code
