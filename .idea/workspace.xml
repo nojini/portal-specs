@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0f26aaf7-6b7d-4177-8306-0e9c47721b3a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmb/agents/agent-builder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmb/agents/module-builder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmb/agents/workflow-builder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmb/workflows/agent.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmb/workflows/module.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmb/workflows/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/analyst.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/architect.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/dev.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/pm.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/quick-flow-solo-dev.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/sm.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/tea.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/tech-writer.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/agents/ux-designer.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/check-implementation-readiness.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/code-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/correct-course.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-epics-and-stories.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-excalidraw-dataflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-excalidraw-diagram.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-excalidraw-flowchart.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-excalidraw-wireframe.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-product-brief.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-story.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/create-ux-design.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/dev-story.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/document-project.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/generate-project-context.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/prd.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/quick-dev.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/quick-spec.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/research.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/retrospective.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/sprint-planning.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/sprint-status.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-atdd.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-automate.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-ci.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-framework.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-nfr.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-test-design.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-test-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/testarch-trace.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/workflow-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/bmm/workflows/workflow-status.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/agents/brainstorming-coach.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/agents/creative-problem-solver.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/agents/design-thinking-coach.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/agents/innovation-strategist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/agents/presentation-master.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/agents/storyteller.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/workflows/design-thinking.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/workflows/innovation-strategy.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/workflows/problem-solving.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/cis/workflows/storytelling.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/core/agents/bmad-master.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/core/tasks/index-docs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/core/tasks/shard-doc.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/core/workflows/brainstorming.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/core/workflows/party-mode.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/commands/bmad/orchestration-custom/agents/orchestrator.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agent-manifest.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmb-agent-builder.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmb-module-builder.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmb-workflow-builder.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-analyst.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-architect.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-dev.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-pm.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-quick-flow-solo-dev.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-sm.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-tea.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-tech-writer.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/bmm-ux-designer.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/cis-brainstorming-coach.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/cis-creative-problem-solver.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/cis-design-thinking-coach.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/cis-innovation-strategist.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/cis-presentation-master.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/cis-storyteller.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/core-bmad-master.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/agents/orchestration-custom-orchestrator.customize.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/cache-manifest.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/agents/orchestrator/_memory/orchestrator-sidecar/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/agents/orchestrator/_memory/orchestrator-sidecar/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/agents/orchestrator/_memory/orchestrator-sidecar/knowledge/repo-registry.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/agents/orchestrator/_memory/orchestrator-sidecar/knowledge/spec-index.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/agents/orchestrator/_memory/orchestrator-sidecar/knowledge/sync-history.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/agents/orchestrator/_memory/orchestrator-sidecar/memories.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/agents/orchestrator/orchestrator.agent.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/custom/orchestration-custom/module.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/files-manifest.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/ides/claude-code.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/manifest.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/task-manifest.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/tool-manifest.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_config/workflow-manifest.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_memory/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_memory/orchestrator-sidecar/repo-registry.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_memory/orchestrator-sidecar/spec-index.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_memory/orchestrator-sidecar/sync-history.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_memory/storyteller-sidecar/stories-told.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/_memory/storyteller-sidecar/story-preferences.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/agents/agent-builder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/agents/module-builder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/agents/workflow-builder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/agent-compilation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/agent-menu-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/agent-metadata.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/brainstorm-context.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/communication-presets.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/critical-actions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/expert-agent-architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/expert-agent-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/module-agent-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/persona-properties.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/principles-crafting.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/reference/module-examples/architect.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/simple-agent-architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/simple-agent-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/data/understanding-agent-types.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-01-brainstorm.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-02-discovery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-03-type-metadata.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-04-persona.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-05-commands-menu.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-06-activation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-07a-build-simple.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-07b-build-expert.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-07c-build-module.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-c/step-08-celebrate.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-01-load-existing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-02-discover-edits.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-03-placeholder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-04-type-metadata.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-05-persona.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-06-commands-menu.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-07-activation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-08a-edit-simple.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-08b-edit-expert.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-08c-edit-module.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-e/e-09-celebrate.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-v/v-01-load-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-v/v-02a-validate-metadata.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-v/v-02b-validate-persona.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-v/v-02c-validate-menu.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-v/v-02d-validate-structure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-v/v-02e-validate-sidecar.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/steps-v/v-03-summary.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/templates/agent-plan.template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/templates/expert-agent-template/expert-agent.template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/templates/simple-agent.template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/agent/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/data/agent-architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/data/agent-spec-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/data/module-installer-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/data/module-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/data/module-yaml-conventions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-01-welcome.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-02-spark.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-03-module-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-04-vision.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-05-identity.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-06-users.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-07-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-08-agents.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-09-workflows.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-10-tools.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-11-scenarios.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-12-creative.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-13-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-b/step-14-finalize.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-01-load-brief.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-01b-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-02-structure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-03-config.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-04-installer.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-05-agents.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-06-workflows.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-07-docs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-c/step-08-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-e/step-01-load-target.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-e/step-02-select-edit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-e/step-03-apply-edit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-e/step-04-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-e/step-05-confirm.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-01-load-target.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-02-file-structure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-03-module-yaml.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-04-agent-specs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-05-workflow-specs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-06-documentation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-07-installation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/steps-v/step-08-report.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/templates/brief-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/templates/workflow-spec-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/module/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/common-workflow-tools.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/csv-data-file-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/frontmatter-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/input-discovery-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/intent-vs-prescriptive-spectrum.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/menu-handling-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/output-format-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/step-file-rules.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/step-type-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/subprocess-optimization-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/trimodal-workflow-structure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/workflow-chaining-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/workflow-examples.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/data/workflow-type-criteria.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-00-conversion.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-01-discovery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-01b-continuation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-02-classification.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-03-requirements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-04-tools.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-05-plan-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-06-design.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-07-foundation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-08-build-step-01.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-09-build-next-step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-10-confirmation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-c/step-11-completion.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-e/step-e-01-assess-workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-e/step-e-02-discover-edits.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-e/step-e-03-fix-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-e/step-e-04-direct-edit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-e/step-e-05-apply-edit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-e/step-e-06-validate-after.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-e/step-e-07-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-01-validate-max-mode.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-01-validate.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-01b-structure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-02-frontmatter-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-02b-path-violations.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-03-menu-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-04-step-type-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-05-output-format-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-06-validation-design-check.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-07-instruction-style-check.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-08-collaborative-experience-check.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-08b-subprocess-optimization.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-09-cohesive-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-10-report-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/steps-v/step-11-plan-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/templates/minimal-output-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/templates/step-01-init-continuable-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/templates/step-1b-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/templates/step-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/templates/workflow-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmb/workflows/workflow/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/analyst.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/architect.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/dev.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/pm.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/quick-flow-solo-dev.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/sm.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/tea.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/tech-writer.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/agents/ux-designer.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/data/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/data/documentation-standards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/data/project-context-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/teams/default-party.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/teams/team-fullstack.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/api-request.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/api-testing-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/auth-session.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/burn-in.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/ci-burn-in.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/component-tdd.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/contract-testing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/data-factories.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/email-auth.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/error-handling.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/feature-flags.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/file-utils.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/fixture-architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/fixtures-composition.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/intercept-network-call.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/log.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/network-error-monitor.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/network-first.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/network-recorder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/nfr-criteria.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/playwright-config.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/probability-impact.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/recurse.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/risk-governance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/selective-testing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/selector-resilience.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/test-healing-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/test-levels-framework.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/test-priorities-matrix.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/test-quality.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/timing-debugging.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/knowledge/visual-debugging.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/testarch/tea-index.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/product-brief.template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/steps/step-01-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/steps/step-01b-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/steps/step-02-vision.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/steps/step-03-users.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/steps/step-04-metrics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/steps/step-05-scope.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/steps/step-06-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/create-product-brief/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/domain-steps/step-01-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/domain-steps/step-02-domain-analysis.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/domain-steps/step-03-competitive-landscape.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/domain-steps/step-04-regulatory-focus.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/domain-steps/step-05-technical-trends.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/domain-steps/step-06-research-synthesis.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/market-steps/step-01-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/market-steps/step-02-customer-behavior.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/market-steps/step-02-customer-insights.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/market-steps/step-03-customer-pain-points.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/market-steps/step-04-customer-decisions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/market-steps/step-05-competitive-analysis.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/market-steps/step-06-research-completion.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/research.template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/technical-steps/step-01-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/technical-steps/step-02-technical-overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/technical-steps/step-03-integration-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/technical-steps/step-04-architectural-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/technical-steps/step-05-implementation-research.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/technical-steps/step-06-research-synthesis.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/1-analysis/research/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-01-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-01b-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-02-discovery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-03-core-experience.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-04-emotional-response.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-05-inspiration.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-06-design-system.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-07-defining-experience.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-08-visual-foundation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-09-design-directions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-10-user-journeys.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-11-component-strategy.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-12-ux-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-13-responsive-accessibility.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/steps/step-14-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/ux-design-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/create-ux-design/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/data/domain-complexity.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/data/prd-purpose.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/data/project-types.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-01-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-01b-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-02-discovery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-03-success.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-04-journeys.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-05-domain.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-06-innovation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-07-project-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-08-scoping.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-09-functional.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-10-nonfunctional.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-11-polish.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-c/step-12-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-e/step-e-01-discovery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-e/step-e-01b-legacy-conversion.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-e/step-e-02-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-e/step-e-03-edit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-e/step-e-04-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-01-discovery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-02-format-detection.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-02b-parity-check.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-03-density-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-04-brief-coverage-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-05-measurability-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-06-traceability-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-07-implementation-leakage-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-08-domain-compliance-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-09-project-type-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-10-smart-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-11-holistic-quality-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-12-completeness-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/steps-v/step-v-13-report-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/templates/prd-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/validation-report-prd-workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/2-plan-workflows/prd/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/steps/step-01-document-discovery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/steps/step-02-prd-analysis.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/steps/step-03-epic-coverage-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/steps/step-04-ux-alignment.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/steps/step-05-epic-quality-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/steps/step-06-final-assessment.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/templates/readiness-report-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/check-implementation-readiness/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/architecture-decision-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/data/domain-complexity.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/data/project-types.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-01-init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-01b-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-02-context.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-03-starter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-04-decisions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-05-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-06-structure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-07-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/steps/step-08-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-architecture/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/steps/step-01-validate-prerequisites.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/steps/step-02-design-epics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/steps/step-03-create-stories.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/steps/step-04-final-validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/templates/epics-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/code-review/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/code-review/instructions.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/code-review/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/correct-course/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/correct-course/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/correct-course/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/create-story/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/create-story/instructions.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/create-story/template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/create-story/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/dev-story/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/dev-story/instructions.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/dev-story/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/retrospective/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/retrospective/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/sprint-planning/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/sprint-planning/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/sprint-planning/sprint-status-template.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/sprint-planning/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/sprint-status/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/4-implementation/sprint-status/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-dev/steps/step-01-mode-detection.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-dev/steps/step-02-context-gathering.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-dev/steps/step-03-execute.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-dev/steps/step-04-self-check.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-dev/steps/step-05-adversarial-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-dev/steps/step-06-resolve-findings.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-dev/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-spec/steps/step-01-understand.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-spec/steps/step-02-investigate.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-spec/steps/step-03-generate.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-spec/steps/step-04-review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-spec/tech-spec-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/bmad-quick-flow/quick-spec/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/documentation-requirements.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/templates/deep-dive-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/templates/index-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/templates/project-overview-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/templates/project-scan-report-schema.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/templates/source-tree-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/workflows/deep-dive-instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/workflows/deep-dive.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/workflows/full-scan-instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/document-project/workflows/full-scan.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/_shared/excalidraw-library.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/_shared/excalidraw-templates.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-dataflow/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-dataflow/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-dataflow/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-diagram/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-diagram/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-diagram/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-flowchart/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-flowchart/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-flowchart/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-wireframe/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-wireframe/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/excalidraw-diagrams/create-wireframe/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/generate-project-context/project-context-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/generate-project-context/steps/step-01-discover.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/generate-project-context/steps/step-02-generate.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/generate-project-context/steps/step-03-complete.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/generate-project-context/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/atdd/atdd-checklist-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/atdd/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/atdd/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/atdd/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/automate/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/automate/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/automate/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/ci/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/ci/github-actions-template.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/ci/gitlab-ci-template.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/ci/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/ci/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/framework/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/framework/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/framework/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/nfr-assess/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/nfr-assess/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/nfr-assess/nfr-report-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/nfr-assess/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-design/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-design/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-design/test-design-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-design/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-review/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-review/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-review/test-review-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/test-review/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/trace/checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/trace/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/trace/trace-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/testarch/trace/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/init/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/init/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/paths/enterprise-brownfield.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/paths/enterprise-greenfield.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/paths/method-brownfield.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/paths/method-greenfield.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/project-levels.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/workflow-status-template.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/bmm/workflows/workflow-status/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/agents/brainstorming-coach.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/agents/creative-problem-solver.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/agents/design-thinking-coach.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/agents/innovation-strategist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/agents/presentation-master.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/agents/storyteller/storyteller.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/teams/creative-squad.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/teams/default-party.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/design-thinking/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/design-thinking/design-methods.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/design-thinking/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/design-thinking/template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/design-thinking/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/innovation-strategy/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/innovation-strategy/innovation-frameworks.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/innovation-strategy/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/innovation-strategy/template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/innovation-strategy/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/problem-solving/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/problem-solving/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/problem-solving/solving-methods.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/problem-solving/template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/problem-solving/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/storytelling/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/storytelling/instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/storytelling/story-types.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/storytelling/template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/cis/workflows/storytelling/workflow.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/agents/bmad-master.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/resources/excalidraw/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/resources/excalidraw/excalidraw-helpers.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/resources/excalidraw/library-loader.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/resources/excalidraw/validate-json-instructions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/tasks/index-docs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/tasks/review-adversarial-general.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/tasks/shard-doc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/tasks/workflow.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/advanced-elicitation/methods.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/advanced-elicitation/workflow.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/brain-methods.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-01-session-setup.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-01b-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-02a-user-selected.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-02b-ai-recommended.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-02c-random-selection.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-02d-progressive-flow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-03-technique-execution.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/steps/step-04-idea-organization.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/brainstorming/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/party-mode/steps/step-01-agent-loading.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/party-mode/steps/step-02-discussion-orchestration.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/party-mode/steps/step-03-graceful-exit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/core/workflows/party-mode/workflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/orchestration-custom/agents/orchestrator/orchestrator.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_bmad/orchestration-custom/config.yaml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="592" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="main" />
+                    <option name="lastUsedInstant" value="1768348654" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="master" />
+                    <option name="lastUsedInstant" value="1768348653" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="38DskMY99GjtPzzdbHCGZh00w3W" />
+  <component name="ProjectViewState">
+    <option name="abbreviatePackageNames" value="true" />
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "//wsl.localhost/Ubuntu/home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-specs",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.standard": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "settings.javascript.linters.eslint",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="Applet">
+      <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="Application" factoryName="Application">
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JUnit" factoryName="JUnit">
+      <option name="TEST_OBJECT" value="class" />
+      <option name="WORKING_DIRECTORY" value="%MODULE_WORKING_DIR%" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="TestNG">
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="WORKING_DIRECTORY" value="%MODULE_WORKING_DIR%" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-WS-253.29346.143" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0f26aaf7-6b7d-4177-8306-0e9c47721b3a" name="Changes" comment="" />
+      <created>1768345617489</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768345617489</updated>
+      <workItem from="1768345618591" duration="6885000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

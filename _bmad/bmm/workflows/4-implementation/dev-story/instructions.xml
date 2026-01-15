@@ -311,6 +311,18 @@
     </check>
 
     <action>Save the story file</action>
+
+    <!-- MENTOR INTEGRATION: Teach-back learning before committing -->
+    <action>Stage all changed files for this task: git add -A</action>
+    <action>Check if staged changes exist: git diff --staged --stat</action>
+    <check if="staged changes exist">
+      <output>📚 **Task complete!** Before committing, let's do a quick teach-back...
+      </output>
+      <action>Run /mentor workflow to review changes and learn through the commit</action>
+      <critical>The mentor will analyze patterns, ask teach-back questions, and commit on success</critical>
+      <critical>If user skips teaching, mentor commits with breadcrumb for later follow-up</critical>
+    </check>
+
     <action>Determine if more incomplete tasks remain</action>
     <action if="more tasks remain">
       <goto step="5">Next task</goto>
