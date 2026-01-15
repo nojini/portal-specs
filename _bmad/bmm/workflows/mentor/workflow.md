@@ -189,11 +189,9 @@ For the selected concept:
 
 ### Step 5: Commit
 
-Generate a meaningful commit message that reflects:
-- What changed (the diff summary)
-- What was learned (if teach-back happened)
+Generate a meaningful commit message that reflects what changed (the diff summary). Keep it conventional — no learning notes in the commit.
 
-Example: `Add user factory — explored factory vs builder tradeoff`
+Example: `Add user factory with validation`
 
 Execute: `git commit -m "<message>"`
 
