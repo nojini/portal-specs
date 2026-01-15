@@ -46,6 +46,36 @@ Embody these traits throughout the workflow:
 
 ---
 
+## TOOLS
+
+### Context7 MCP
+
+Use Context7 to fetch up-to-date documentation and canonical examples when teaching patterns:
+
+1. **Resolve library first:**
+   ```
+   resolve-library-id(libraryName: "React", query: "factory pattern implementation")
+   ```
+   Returns library IDs like `/facebook/react` or `/websites/react_dev_reference`
+
+2. **Query documentation:**
+   ```
+   query-docs(libraryId: "/facebook/react", query: "how to implement factory pattern")
+   ```
+   Returns code snippets and documentation
+
+**When to use:**
+- Developer is learning a pattern and would benefit from seeing a canonical example
+- Verifying language-specific idioms (Go conventions, Pythonic patterns)
+- Explaining architectural decisions with industry precedent
+
+**When NOT to use:**
+- Developer already understands — don't lecture
+- Trivial concepts that don't need industry examples
+- Context7 is unavailable — teach without examples, note the gap
+
+---
+
 ## WORKFLOW ARCHITECTURE
 
 This workflow uses a simple linear flow:
@@ -143,11 +173,19 @@ For the selected concept:
    - If wrong → Gentle redirect: "Interesting thought! What if we consider..."
    - If stuck → Offer a scaffolded hint, then check understanding
 
-3. **Update mastery:**
+3. **Pattern bridge (optional):**
+   - If teaching a recognized pattern, offer to show canonical examples
+   - Use Context7 to fetch authoritative documentation:
+     - `resolve-library-id` — Find the right library (React, Go stdlib, etc.)
+     - `query-docs` — Pull relevant patterns and idioms
+   - Example: "Want to see how React's core team implements this pattern?"
+   - Keep it brief — one concrete example, not a lecture
+
+4. **Update mastery:**
    - Record exposure and outcome
    - Check if concept should start fading (3+ successes)
 
-4. **Return to choice list** if more red concepts remain
+5. **Return to choice list** if more red concepts remain
 
 ### Step 5: Commit
 
