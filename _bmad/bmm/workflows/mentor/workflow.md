@@ -1,10 +1,26 @@
 ---
 name: mentor
-description: Teach-back learning workflow that helps developers understand their code through Socratic dialogue before committing
+description: Teach-back learning workflow with mastery tracking. Use "/mentor" for review, "/mentor status" to view progress.
 standalone: true
 ---
 
-# Mentor Review Workflow
+# Mentor Workflow 🦆
+
+**Modes:**
+- `/mentor` or `/mentor review` — Analyze staged changes, run teach-back, commit
+- `/mentor status` — Display mastery progress for current repo
+
+---
+
+## MODE DETECTION
+
+Check the user's invocation:
+- If called with "status" argument → Jump to STATUS MODE
+- Otherwise → Continue with REVIEW MODE (default)
+
+---
+
+# REVIEW MODE
 
 **Goal:** Analyze staged git changes, identify patterns and concepts worth discussing, engage the developer in teach-back dialogue to verify understanding, then commit.
 
@@ -194,10 +210,76 @@ Store at `~/.mentor/<repo-hash>.json`:
 
 ---
 
-## OUTPUT
+## REVIEW MODE OUTPUT
 
 This workflow modifies:
 1. Git — Creates a commit
 2. Mastery state — Updates `~/.mentor/<repo-hash>.json`
 
 No other files are created or modified.
+
+---
+
+# STATUS MODE
+
+**Goal:** Show the developer their mastery state for the current repository.
+
+## STATUS EXECUTION
+
+### Step 1: Load Mastery State
+
+1. Run `git rev-parse --show-toplevel` to get repo root
+2. Generate repo hash from the path
+3. Check for mastery file at `~/.mentor/<repo-hash>.json`
+4. Alternatively, run `mentor dump` if the CLI is available
+
+If no mastery file exists:
+```
+Mentor not initialized for this repo yet.
+
+To start tracking mastery, stage some changes and run /mentor
+```
+
+### Step 2: Display Status
+
+Parse the mastery state and display:
+
+```
+🦆 Mastery Status
+
+Sessions: X | Commits: Y
+
+✅ Graduated (won't be asked):
+   - pattern:factory
+   - practice:error-handling
+
+🔄 Fading (2 more successes to graduate):
+   - pattern:repository
+
+📚 Active (in rotation):
+   - pattern:observer (2/3 successful)
+   - idiom:list-comprehension (1/3 successful)
+
+📌 Breadcrumbs (skipped, worth revisiting):
+   - pattern:singleton (skipped 2 days ago)
+```
+
+Omit empty categories.
+
+### Step 3: Offer Actions (Optional)
+
+If user wants to interact:
+```
+What would you like to do?
+1. Clear a breadcrumb (mark as followed up)
+2. Reset a concept (move back to active)
+3. Done
+```
+
+Otherwise, status display is complete.
+
+---
+
+## STATUS MODE OUTPUT
+
+Read-only. No files modified unless user explicitly clears breadcrumbs or resets concepts.
