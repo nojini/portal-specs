@@ -4,15 +4,16 @@
 
 | Metric | Value |
 |--------|-------|
-| Total Syncs | 6 |
+| Total Syncs | 7 |
 | Last Sync | 2026-01-18 |
-| Drift Events | 3 (resolved) |
+| Drift Events | 4 (resolved) |
 | Change Proposals | 0 |
 
 ## Timeline
 
 | Date | Action | Repos Affected | Specs Synced | Notes |
 |------|--------|----------------|--------------|-------|
+| 2026-01-18 | Distribution | frontend, backend | sprint-status, TEA config (dfac0ed) | Implementation tracking |
 | 2026-01-18 | Distribution | frontend, backend | dev-workflow, sidecar, config (4832f39) | Infrastructure updates only |
 | 2026-01-18 | Distribution | frontend, backend | story 1-2 spec, sprint-status (5d3bfb8) | Story 1.2 ready-for-dev |
 | 2026-01-18 | Distribution | frontend, backend | story 1-1, test-review, sprint-status (5c951fc) | Story 1.1 review complete |
@@ -32,6 +33,7 @@
 
 | Date | Repo | Spec | Expected | Actual | Resolution |
 |------|------|------|----------|--------|------------|
+| 2026-01-18 | frontend, backend | all | dfac0ed | 4832f39 | Resolved via distribution |
 | 2026-01-18 | frontend, backend | all | 4832f39 | 5d3bfb8 | Resolved via distribution |
 | 2026-01-18 | frontend, backend | all | 089b584 | 1ee2b5f | Resolved via distribution |
 | 2026-01-17 | frontend, backend | all | 1ee2b5f | 4fbf78c | Resolved via distribution |
