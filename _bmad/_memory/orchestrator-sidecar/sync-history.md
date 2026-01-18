@@ -4,15 +4,17 @@
 
 | Metric | Value |
 |--------|-------|
-| Total Syncs | 1 |
-| Last Sync | 2026-01-17 |
-| Drift Events | 1 (resolved) |
+| Total Syncs | 3 |
+| Last Sync | 2026-01-18 |
+| Drift Events | 2 (resolved) |
 | Change Proposals | 0 |
 
 ## Timeline
 
 | Date | Action | Repos Affected | Specs Synced | Notes |
 |------|--------|----------------|--------------|-------|
+| 2026-01-18 | Upstream sync | backend → specs | story 1-1 status, sprint-status, test-review | Story 1.1 completed, moved to review |
+| 2026-01-18 | Distribution | frontend, backend | story 1-1, test-design, framework-specs (089b584) | 1 commit: scaffolding docs |
 | 2026-01-17 | First distribution | frontend, backend | all (1ee2b5f) | Submodules updated from 4fbf78c → 1ee2b5f |
 | 2026-01-17 | Submodules initialized | frontend, backend | - | GitHub remote URLs configured |
 | 2026-01-13 | Registry initialized | frontend, backend | none | Consumer repos registered, awaiting first spec creation |
@@ -27,6 +29,7 @@
 
 | Date | Repo | Spec | Expected | Actual | Resolution |
 |------|------|------|----------|--------|------------|
+| 2026-01-18 | frontend, backend | all | 089b584 | 1ee2b5f | Resolved via distribution |
 | 2026-01-17 | frontend, backend | all | 1ee2b5f | 4fbf78c | Resolved via distribution |
 
 ## Change Proposals
