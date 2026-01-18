@@ -1,6 +1,6 @@
 # Story 1.3: Error Handling Infrastructure
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -46,45 +46,45 @@ So that **no user issue falls through the cracks**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create AppError exception hierarchy** (AC: #1)
-  - [ ] 1.1 Create `app/core/exceptions.py`
-  - [ ] 1.2 Implement AppError base class with `message: str`, `code: str`, `details: dict | None`
-  - [ ] 1.3 Create BedrockError subclass
-  - [ ] 1.4 Create ServiceNowError subclass
-  - [ ] 1.5 Create ToolAPIError subclass
-  - [ ] 1.6 Add docstrings explaining each error type's use case
+- [x] **Task 1: Create AppError exception hierarchy** (AC: #1)
+  - [x] 1.1 Create `app/core/exceptions.py`
+  - [x] 1.2 Implement AppError base class with `message: str`, `code: str`, `details: dict | None`
+  - [x] 1.3 Create BedrockError subclass
+  - [x] 1.4 Create ServiceNowError subclass
+  - [x] 1.5 Create ToolAPIError subclass
+  - [x] 1.6 Add docstrings explaining each error type's use case
 
-- [ ] **Task 2: Create global exception handler** (AC: #2, #3, #4)
-  - [ ] 2.1 Create `app/core/error_handlers.py`
-  - [ ] 2.2 Implement `app_error_handler(request: Request, exc: AppError)` function
-  - [ ] 2.3 Log ticket payload to structlog (MVP placeholder for ServiceNow)
-  - [ ] 2.4 Return JSONResponse with ErrorResponse model
-  - [ ] 2.5 Set `fallback_action: "email_support"` in response
-  - [ ] 2.6 Set `ticket: None` (ServiceNow integration not yet implemented)
+- [x] **Task 2: Create global exception handler** (AC: #2, #3, #4)
+  - [x] 2.1 Create `app/core/error_handlers.py`
+  - [x] 2.2 Implement `app_error_handler(request: Request, exc: AppError)` function
+  - [x] 2.3 Log ticket payload to structlog (MVP placeholder for ServiceNow)
+  - [x] 2.4 Return JSONResponse with ErrorResponse model
+  - [x] 2.5 Set `fallback_action: "email_support"` in response
+  - [x] 2.6 Set `ticket: None` (ServiceNow integration not yet implemented)
 
-- [ ] **Task 3: Create generic exception handler for unhandled errors** (AC: #4)
-  - [ ] 3.1 Implement `generic_error_handler(request: Request, exc: Exception)` function
-  - [ ] 3.2 Wrap exception in AppError with code "INTERNAL_ERROR"
-  - [ ] 3.3 Sanitize details (remove stack traces from response, keep for logs)
-  - [ ] 3.4 Log full exception details to structlog for debugging
+- [x] **Task 3: Create generic exception handler for unhandled errors** (AC: #4)
+  - [x] 3.1 Implement `generic_error_handler(request: Request, exc: Exception)` function
+  - [x] 3.2 Wrap exception in AppError with code "INTERNAL_ERROR"
+  - [x] 3.3 Sanitize details (remove stack traces from response, keep for logs)
+  - [x] 3.4 Log full exception details to structlog for debugging
 
-- [ ] **Task 4: Register handlers in FastAPI app** (AC: #2)
-  - [ ] 4.1 Update `app/main.py` to import exception handlers
-  - [ ] 4.2 Register `app_error_handler` for `AppError` exceptions
-  - [ ] 4.3 Register `generic_error_handler` for `Exception` base class
+- [x] **Task 4: Register handlers in FastAPI app** (AC: #2)
+  - [x] 4.1 Update `app/main.py` to import exception handlers
+  - [x] 4.2 Register `app_error_handler` for `AppError` exceptions
+  - [x] 4.3 Register `generic_error_handler` for `Exception` base class
 
-- [ ] **Task 5: Write tests for exception handling** (AC: #1, #2, #3, #4)
-  - [ ] 5.1 Create `tests/core/test_exceptions.py`
-  - [ ] 5.2 Test AppError instantiation with all parameters
-  - [ ] 5.3 Test subclass inheritance (BedrockError, ServiceNowError, ToolAPIError)
-  - [ ] 5.4 Create `tests/core/test_error_handlers.py`
-  - [ ] 5.5 Test app_error_handler returns correct ErrorResponse structure
-  - [ ] 5.6 Test generic_error_handler wraps unknown exceptions
-  - [ ] 5.7 Test ErrorResponse serializes to camelCase
-  - [ ] 5.8 Verify ticket is null and fallback_action is "email_support"
+- [x] **Task 5: Write tests for exception handling** (AC: #1, #2, #3, #4)
+  - [x] 5.1 Create `tests/core/test_exceptions.py`
+  - [x] 5.2 Test AppError instantiation with all parameters
+  - [x] 5.3 Test subclass inheritance (BedrockError, ServiceNowError, ToolAPIError)
+  - [x] 5.4 Create `tests/core/test_error_handlers.py`
+  - [x] 5.5 Test app_error_handler returns correct ErrorResponse structure
+  - [x] 5.6 Test generic_error_handler wraps unknown exceptions
+  - [x] 5.7 Test ErrorResponse serializes to camelCase
+  - [x] 5.8 Verify ticket is null and fallback_action is "email_support"
 
-- [ ] **Task 6: Export exceptions from package** (AC: all)
-  - [ ] 6.1 Update `app/core/__init__.py` with exception exports
+- [x] **Task 6: Export exceptions from package** (AC: all)
+  - [x] 6.1 Update `app/core/__init__.py` with exception exports
 
 ---
 
@@ -406,11 +406,40 @@ structlog
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+None required - all tests pass on first implementation attempt.
+
 ### Completion Notes List
+
+- Implemented AppError base class with `message`, `code`, `details` attributes following architecture patterns
+- Created BedrockError, ServiceNowError, ToolAPIError subclasses with comprehensive docstrings
+- Implemented `app_error_handler` that logs ticket payload to structlog (MVP) and returns ErrorResponse
+- Implemented `generic_error_handler` for unhandled exceptions with INTERNAL_ERROR code and sanitized details
+- Registered both handlers in `app/main.py`
+- Exported all exceptions and handlers from `app/core/__init__.py`
+- All 135 tests pass (24 new tests added for this story)
 
 ### File List
 
+**New Files:**
+- `app/core/exceptions.py` - AppError hierarchy
+- `app/core/error_handlers.py` - Global exception handlers
+- `tests/core/__init__.py` - Test package init
+- `tests/core/test_exceptions.py` - 10 tests for exception classes
+- `tests/core/test_error_handlers.py` - 12 tests for handlers
+
+**Modified Files:**
+- `app/core/__init__.py` - Added exports for exceptions and handlers
+- `app/main.py` - Registered exception handlers
+- `tests/test_main.py` - Added 2 tests for handler registration
+
+---
+
+## Change Log
+
+| Date | Change | Author |
+|------|--------|--------|
+| 2026-01-18 | Story implementation complete - all ACs satisfied | Dev Agent (Claude Opus 4.5) |
