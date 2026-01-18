@@ -1,6 +1,6 @@
 # Story 1.2: CamelModel Base & Core Schemas
 
-Status: review
+Status: done
 
 ---
 
@@ -50,61 +50,61 @@ So that **I can consume them directly without transformation**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create CamelModel base class** (AC: #1)
-  - [ ] 1.1 Create `app/schemas/base.py`
-  - [ ] 1.2 Implement CamelModel with `alias_generator=to_camel` and `populate_by_name=True`
-  - [ ] 1.3 Add docstring explaining the auto-conversion pattern
+- [x] **Task 1: Create CamelModel base class** (AC: #1)
+  - [x] 1.1 Create `app/schemas/base.py`
+  - [x] 1.2 Implement CamelModel with `alias_generator=to_camel` and `populate_by_name=True`
+  - [x] 1.3 Add docstring explaining the auto-conversion pattern
 
-- [ ] **Task 2: Create OptionItem schema** (AC: #3)
-  - [ ] 2.1 Create `app/schemas/options.py`
-  - [ ] 2.2 Define OptionItem with `value: str` and `label: str`
+- [x] **Task 2: Create OptionItem schema** (AC: #3)
+  - [x] 2.1 Create `app/schemas/options.py`
+  - [x] 2.2 Define OptionItem with `value: str` and `label: str`
 
-- [ ] **Task 3: Create InputSpec schema** (AC: #3)
-  - [ ] 3.1 Add InputSpec to `app/schemas/session.py`
-  - [ ] 3.2 Include fields: `id`, `type` (Literal), `label`, `placeholder`, `options`, `required`
-  - [ ] 3.3 Set `type` as Literal["text", "select", "multi-select", "radio"]
-  - [ ] 3.4 Make `placeholder` and `options` optional (None by default)
-  - [ ] 3.5 Default `required` to True
+- [x] **Task 3: Create InputSpec schema** (AC: #3)
+  - [x] 3.1 Add InputSpec to `app/schemas/session.py`
+  - [x] 3.2 Include fields: `id`, `type` (Literal), `label`, `placeholder`, `options`, `required`
+  - [x] 3.3 Set `type` as Literal["text", "select", "multi-select", "radio"]
+  - [x] 3.4 Make `placeholder` and `options` optional (None by default)
+  - [x] 3.5 Default `required` to True
 
-- [ ] **Task 4: Create ProgressInfo schema** (AC: #4)
-  - [ ] 4.1 Add ProgressInfo to `app/schemas/session.py`
-  - [ ] 4.2 Include fields: `current_step: int`, `total_steps: int`, `step_id: str`
+- [x] **Task 4: Create ProgressInfo schema** (AC: #4)
+  - [x] 4.1 Add ProgressInfo to `app/schemas/session.py`
+  - [x] 4.2 Include fields: `current_step: int`, `total_steps: int`, `step_id: str`
 
-- [ ] **Task 5: Create ResultItem schema** (AC: #5)
-  - [ ] 5.1 Add ResultItem to `app/schemas/session.py`
-  - [ ] 5.2 Include fields: `id`, `type` (Literal), `description`, `status` (Literal), `details`, `timestamp`
-  - [ ] 5.3 Set `type` as Literal["selection", "api-call", "action", "ticket", "next-step", "error"]
-  - [ ] 5.4 Set `status` as Literal["pending", "in-progress", "completed", "failed"] - REQUIRED, NOT optional
-  - [ ] 5.5 Make `details` optional (None by default)
-  - [ ] 5.6 Use `datetime` type for timestamp
+- [x] **Task 5: Create ResultItem schema** (AC: #5)
+  - [x] 5.1 Add ResultItem to `app/schemas/session.py`
+  - [x] 5.2 Include fields: `id`, `type` (Literal), `description`, `status` (Literal), `details`, `timestamp`
+  - [x] 5.3 Set `type` as Literal["selection", "api-call", "action", "ticket", "next-step", "error"]
+  - [x] 5.4 Set `status` as Literal["pending", "in-progress", "completed", "failed"] - REQUIRED, NOT optional
+  - [x] 5.5 Make `details` optional (None by default)
+  - [x] 5.6 Use `datetime` type for timestamp
 
-- [ ] **Task 6: Create SessionResponse schema** (AC: #2)
-  - [ ] 6.1 Add SessionResponse to `app/schemas/session.py`
-  - [ ] 6.2 Include fields: `session_id`, `message`, `input`, `progress`, `results`, `complete`
-  - [ ] 6.3 Make `input` optional (InputSpec | None)
-  - [ ] 6.4 Type `results` as `list[ResultItem]`
-  - [ ] 6.5 Type `complete` as `bool`
+- [x] **Task 6: Create SessionResponse schema** (AC: #2)
+  - [x] 6.1 Add SessionResponse to `app/schemas/session.py`
+  - [x] 6.2 Include fields: `session_id`, `message`, `input`, `progress`, `results`, `complete`
+  - [x] 6.3 Make `input` optional (InputSpec | None)
+  - [x] 6.4 Type `results` as `list[ResultItem]`
+  - [x] 6.5 Type `complete` as `bool`
 
-- [ ] **Task 7: Create TicketInfo schema** (AC: #2)
-  - [ ] 7.1 Add TicketInfo to `app/schemas/session.py`
-  - [ ] 7.2 Include fields: `ticket_id: str`, `url: str`
-  - [ ] 7.3 Add optional `ticket` field to SessionResponse
+- [x] **Task 7: Create TicketInfo schema** (AC: #2)
+  - [x] 7.1 Add TicketInfo to `app/schemas/session.py`
+  - [x] 7.2 Include fields: `ticket_id: str`, `url: str`
+  - [x] 7.3 Add optional `ticket` field to SessionResponse
 
-- [ ] **Task 8: Create ErrorResponse schema** (AC: implicit from architecture)
-  - [ ] 8.1 Create `app/schemas/errors.py`
-  - [ ] 8.2 Include fields: `error`, `code`, `details`, `ticket`, `fallback_action`
-  - [ ] 8.3 Make `details`, `ticket`, `fallback_action` optional
+- [x] **Task 8: Create ErrorResponse schema** (AC: implicit from architecture)
+  - [x] 8.1 Create `app/schemas/errors.py`
+  - [x] 8.2 Include fields: `error`, `code`, `details`, `ticket`, `fallback_action`
+  - [x] 8.3 Make `details`, `ticket`, `fallback_action` optional
 
-- [ ] **Task 9: Write tests for camelCase serialization** (AC: #1, #2, #3, #4, #5)
-  - [ ] 9.1 Create `tests/core/test_schemas.py`
-  - [ ] 9.2 Test CamelModel serializes snake_case → camelCase
-  - [ ] 9.3 Test SessionResponse serialization
-  - [ ] 9.4 Test InputSpec with all type variants
-  - [ ] 9.5 Test ResultItem status values
-  - [ ] 9.6 Test ProgressInfo serialization
+- [x] **Task 9: Write tests for camelCase serialization** (AC: #1, #2, #3, #4, #5)
+  - [x] 9.1 Create `tests/core/test_schemas.py`
+  - [x] 9.2 Test CamelModel serializes snake_case → camelCase
+  - [x] 9.3 Test SessionResponse serialization
+  - [x] 9.4 Test InputSpec with all type variants
+  - [x] 9.5 Test ResultItem status values
+  - [x] 9.6 Test ProgressInfo serialization
 
-- [ ] **Task 10: Export schemas from package** (AC: all)
-  - [ ] 10.1 Update `app/schemas/__init__.py` with exports
+- [x] **Task 10: Export schemas from package** (AC: all)
+  - [x] 10.1 Update `app/schemas/__init__.py` with exports
 
 ---
 
