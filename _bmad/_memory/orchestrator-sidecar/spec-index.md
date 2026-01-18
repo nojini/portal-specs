@@ -20,7 +20,8 @@
 | 1-2 | CamelModel Base | 1-2-camelmodel-base-core-schemas.md | done | backend |
 | 1-3 | Error Handling | 1-3-error-handling-infrastructure.md | review | backend |
 | 1-4 | structlog Logging | 1-4-structlog-logging-setup.md | review | backend |
-| 1-5 | Health Endpoint | 1-5-health-endpoint.md | ready-for-dev | backend |
+| 1-5 | Health Endpoint | 1-5-health-endpoint.md | review | backend |
+| 1-6 | Session Start Endpoint | 1-6-session-start-endpoint-tool-first.md | ready-for-dev | backend |
 
 ## Sprint Status
 
@@ -72,14 +73,15 @@ gto-agile-tooling-portal-specs/
 │   └── project-context.md     (COMPLETE)
 │
 ├── frontend (consumes: PRD, UI/UX, API, frontend-stories)
-│   └── [SYNCED] c48a53b
+│   └── [SYNCED] 3d5d262
 │
 └── backend (consumes: PRD, Arch, API, data-models, backend-stories)
-    └── [SYNCED] c48a53b
+    └── [SYNCED] 3d5d262
 ```
 
 ## Next Implementation Steps
 
 1. **Story 1.4** — structlog logging (in review)
-2. **Story 1.5** — Health endpoint (ready-for-dev)
-3. **Stories 1.6-1.8** — Session endpoints (backlog)
+2. **Story 1.5** — Health endpoint (in review)
+3. **Story 1.6** — Session Start endpoint (ready-for-dev)
+4. **Stories 1.7-1.8** — Remaining session endpoints (backlog)
