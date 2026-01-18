@@ -2,7 +2,7 @@
 # project: gto-agile-tooling-portal-specs
 # project_key: GTO
 # tracking_system: file-system
-# story_location: _bmad-output/implementation-artifacts
+# story_location: _bmad-output/implementation-artifacts/epic-{n}/stories/
 
 # STATUS DEFINITIONS:
 # ==================
@@ -37,7 +37,7 @@ generated: 2026-01-17
 project: gto-agile-tooling-portal-specs
 project_key: GTO
 tracking_system: file-system
-story_location: _bmad-output/implementation-artifacts
+story_location: _bmad-output/implementation-artifacts/epic-{n}/stories/
 
 development_status:
   # Epic 1: Backend Foundation

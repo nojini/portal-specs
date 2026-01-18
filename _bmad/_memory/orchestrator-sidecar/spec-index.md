@@ -16,12 +16,12 @@
 
 | ID | Name | Path | Status | Consumers |
 |----|------|------|--------|-----------|
-| 1-1 | Project Scaffolding | 1-1-project-scaffolding-configuration.md | done | backend |
-| 1-2 | CamelModel Base | 1-2-camelmodel-base-core-schemas.md | done | backend |
-| 1-3 | Error Handling | 1-3-error-handling-infrastructure.md | review | backend |
-| 1-4 | structlog Logging | 1-4-structlog-logging-setup.md | review | backend |
-| 1-5 | Health Endpoint | 1-5-health-endpoint.md | review | backend |
-| 1-6 | Session Start Endpoint | 1-6-session-start-endpoint-tool-first.md | ready-for-dev | backend |
+| 1-1 | Project Scaffolding | epic-1/stories/1-1-project-scaffolding-configuration.md | done | backend |
+| 1-2 | CamelModel Base | epic-1/stories/1-2-camelmodel-base-core-schemas.md | done | backend |
+| 1-3 | Error Handling | epic-1/stories/1-3-error-handling-infrastructure.md | review | backend |
+| 1-4 | structlog Logging | epic-1/stories/1-4-structlog-logging-setup.md | review | backend |
+| 1-5 | Health Endpoint | epic-1/stories/1-5-health-endpoint.md | review | backend |
+| 1-6 | Session Start Endpoint | epic-1/stories/1-6-session-start-endpoint-tool-first.md | ready-for-dev | backend |
 
 ## Sprint Status
 
@@ -64,11 +64,17 @@ gto-agile-tooling-portal-specs/
 │   │
 │   ├── implementation-artifacts/  (IN PROGRESS)
 │   │   ├── sprint-status.yaml
-│   │   ├── 1-1-*.md (done)
-│   │   ├── 1-2-*.md (done)
-│   │   ├── 1-3-*.md (review)
-│   │   ├── 1-4-*.md (review)
-│   │   └── 1-5-*.md (ready-for-dev)
+│   │   └── epic-1/
+│   │       ├── epic-1-test-design.md
+│   │       ├── pytest-framework-spec.md
+│   │       ├── playwright-framework-spec.md
+│   │       └── stories/
+│   │           ├── 1-1-*.md (done)
+│   │           ├── 1-2-*.md (done)
+│   │           ├── 1-3-*.md (review)
+│   │           ├── 1-4-*.md (review)
+│   │           ├── 1-5-*.md (review)
+│   │           └── 1-6-*.md (ready-for-dev)
 │   │
 │   └── project-context.md     (COMPLETE)
 │
