@@ -46,4 +46,4 @@ logs/
 # Environment files (if any are added)
 .env
 .env.local
-.env.*.local
+.env.*.local.idea/
