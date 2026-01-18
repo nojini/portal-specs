@@ -1,7 +1,35 @@
 # Spec Index
 
-> Last scanned: 2026-01-15
-> Status: Frontend documented (brownfield), awaiting PRD creation
+> Last scanned: 2026-01-18
+> Status: Full planning complete, Epic 1 in progress
+
+## Planning Artifacts
+
+| ID | Name | Path | Consumers | Last Modified |
+|----|------|------|-----------|---------------|
+| prd | Product Requirements Document | _bmad-output/planning-artifacts/prd.md | frontend, backend | 2026-01-16 |
+| architecture | Architecture Decision Document | _bmad-output/planning-artifacts/architecture.md | backend | 2026-01-16 |
+| epics | Epic Breakdown | _bmad-output/planning-artifacts/epics.md | frontend, backend | 2026-01-16 |
+| product-brief | Product Brief | _bmad-output/planning-artifacts/product-brief-*.md | frontend, backend | 2026-01-15 |
+
+## Implementation Artifacts
+
+| ID | Name | Path | Status | Consumers |
+|----|------|------|--------|-----------|
+| 1-1 | Project Scaffolding | 1-1-project-scaffolding-configuration.md | done | backend |
+| 1-2 | CamelModel Base | 1-2-camelmodel-base-core-schemas.md | done | backend |
+| 1-3 | Error Handling | 1-3-error-handling-infrastructure.md | review | backend |
+| 1-4 | structlog Logging | 1-4-structlog-logging-setup.md | review | backend |
+| 1-5 | Health Endpoint | 1-5-health-endpoint.md | ready-for-dev | backend |
+
+## Sprint Status
+
+| Epic | Status | Stories Done | Stories Total |
+|------|--------|--------------|---------------|
+| Epic 1: Backend Foundation | in-progress | 2 | 8 |
+| Epic 2a: Backend Vertical Slice | backlog | 0 | 12 |
+| Epic 2b: Frontend Integration | backlog | 0 | 7 |
+| Epic 3-6: Expansion | backlog | 0 | 28+ |
 
 ## Brownfield Documentation
 
@@ -20,75 +48,38 @@
 - `state-management.md` - Zustand + TanStack Query
 - `development-guide.md` - Setup and conventions
 
-## PRDs
-
-| ID | Name | Path | Consumers | Last Modified |
-|----|------|------|-----------|---------------|
-| - | No PRDs found | - | - | - |
-
-## Architecture Documents
-
-| ID | Name | Path | Consumers | Last Modified |
-|----|------|------|-----------|---------------|
-| - | No architecture docs found | - | - | - |
-
-## UI/UX Design Specs
-
-| ID | Name | Path | Consumers | Last Modified |
-|----|------|------|-----------|---------------|
-| - | No UI/UX specs found | - | - | - |
-
-## Epics & Stories
-
-| ID | Name | Epic | Path | Consumers | Last Modified |
-|----|------|------|------|-----------|---------------|
-| - | No stories found | - | - | - | - |
-
-## API Contracts
-
-| ID | Name | Path | Consumers | Last Modified |
-|----|------|------|-----------|---------------|
-| - | No API contracts found | - | - | - |
-
 ## Dependency Map
 
 ```
 gto-agile-tooling-portal-specs/
 ├── docs/
-│   └── frontend/          (BROWNFIELD DOCS - COMPLETE)
-│       ├── index.md       (master index)
-│       ├── architecture.md
-│       ├── api-contracts.md
-│       └── ... (7 files total)
+│   └── frontend/              (BROWNFIELD DOCS - COMPLETE)
 │
-├── _bmad-output/          (spec output location)
-│   ├── prd/               (empty - next step)
-│   ├── architecture/      (empty)
-│   ├── ux/                (empty)
-│   ├── epics/             (empty)
-│   └── api-contracts/     (empty)
+├── _bmad-output/
+│   ├── planning-artifacts/    (COMPLETE)
+│   │   ├── prd.md
+│   │   ├── architecture.md
+│   │   └── epics.md
+│   │
+│   ├── implementation-artifacts/  (IN PROGRESS)
+│   │   ├── sprint-status.yaml
+│   │   ├── 1-1-*.md (done)
+│   │   ├── 1-2-*.md (done)
+│   │   ├── 1-3-*.md (review)
+│   │   ├── 1-4-*.md (review)
+│   │   └── 1-5-*.md (ready-for-dev)
+│   │
+│   └── project-context.md     (COMPLETE)
 │
 ├── frontend (consumes: PRD, UI/UX, API, frontend-stories)
-│   └── [DOCUMENTED] - existing codebase analyzed
+│   └── [SYNCED] c48a53b
 │
 └── backend (consumes: PRD, Arch, API, data-models, backend-stories)
-    └── [NOT CREATED] - needs design from specs
+    └── [SYNCED] c48a53b
 ```
 
-## Next Steps
+## Next Implementation Steps
 
-1. **Create a PRD** using `/prd` workflow
-   - Input: `docs/frontend/index.md` as brownfield context
-   - Output: PRD defining full system (frontend + backend)
-
-2. **Create Architecture** using `/create-architecture`
-   - Focus on backend design to serve existing frontend
-   - Reference `docs/frontend/api-contracts.md` for required endpoints
-
-3. **Create UI/UX specs** (optional, frontend already exists)
-
-4. **Generate Epics & Stories** using `/create-epics-and-stories`
-   - Backend implementation stories
-   - Frontend enhancement stories
-
-5. **Distribute specs** to consumer repos via Orchestrator
+1. **Story 1.4** — structlog logging (in review)
+2. **Story 1.5** — Health endpoint (ready-for-dev)
+3. **Stories 1.6-1.8** — Session endpoints (backlog)
