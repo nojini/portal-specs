@@ -13,8 +13,16 @@
 
 | Name | Path | Type | Consumes | Last Sync | Status |
 |------|------|------|----------|-----------|--------|
-| frontend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-frontend | frontend | PRD, UI/UX, API-contracts, frontend-stories | never | pending-init |
-| backend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-backend | backend | PRD, Architecture, API-contracts, data-models, backend-stories | never | pending-init |
+| frontend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-frontend | frontend | PRD, UI/UX, API-contracts, frontend-stories | 2026-01-17 | synced (1ee2b5f) |
+| backend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-backend | backend | PRD, Architecture, API-contracts, data-models, backend-stories | 2026-01-17 | synced (1ee2b5f) |
+
+## Remote URLs
+
+| Repo | GitHub URL |
+|------|------------|
+| specs | https://github.com/nojini/portal-specs.git |
+| frontend | https://github.com/nojini/portal-frontend.git |
+| backend | https://github.com/nojini/portal-backend.git |
 
 ## Spec Consumption Matrix
 
@@ -40,4 +48,7 @@
 
 Registered: 2026-01-13
 Registrar: Orchestrator Agent
-Consumer repos are currently empty - awaiting initial spec distribution.
+Initialized: 2026-01-17
+- Submodules configured with GitHub remote URLs
+- Frontend: brownfield codebase committed
+- Backend: empty, ready for implementation
