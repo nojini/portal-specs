@@ -1,6 +1,6 @@
 # Story 1.2: CamelModel Base & Core Schemas
 
-Status: ready-for-dev
+Status: review
 
 ---
 
