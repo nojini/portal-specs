@@ -1,6 +1,6 @@
 # Story 1.6: Session Start Endpoint (Tool-First)
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -61,47 +61,47 @@ So that **the system can provide relevant assistance**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create session request/response schemas** (AC: #1, #3, #4, #5)
-  - [ ] 1.1 Create `app/schemas/session.py`
-  - [ ] 1.2 Define `SessionStartRequest` model with optional `tool` field (validated enum)
-  - [ ] 1.3 Define `InputSpec` model with `id`, `type`, `label`, `placeholder`, `options`, `required`
-  - [ ] 1.4 Define `OptionItem` model with `value` and `label` fields
-  - [ ] 1.5 Define `ProgressInfo` model with `current_step`, `total_steps`, `step_id`
-  - [ ] 1.6 Define `ResultItem` model (empty for now but structure ready)
-  - [ ] 1.7 Define `SessionResponse` model inheriting from `CamelModel`
-  - [ ] 1.8 Define `ToolType` enum for valid tool values
+- [x] **Task 1: Create session request/response schemas** (AC: #1, #3, #4, #5)
+  - [x] 1.1 Create `app/schemas/session.py`
+  - [x] 1.2 Define `SessionStartRequest` model with optional `tool` field (validated enum)
+  - [x] 1.3 Define `InputSpec` model with `id`, `type`, `label`, `placeholder`, `options`, `required`
+  - [x] 1.4 Define `OptionItem` model with `value` and `label` fields
+  - [x] 1.5 Define `ProgressInfo` model with `current_step`, `total_steps`, `step_id`
+  - [x] 1.6 Define `ResultItem` model (empty for now but structure ready)
+  - [x] 1.7 Define `SessionResponse` model inheriting from `CamelModel`
+  - [x] 1.8 Define `ToolType` enum for valid tool values
 
-- [ ] **Task 2: Create session route** (AC: #1, #2, #3)
-  - [ ] 2.1 Create `app/api/routes/session.py`
-  - [ ] 2.2 Implement `POST /api/session/start` endpoint
-  - [ ] 2.3 Generate UUID for sessionId using `uuid.uuid4()`
-  - [ ] 2.4 Implement tool selection logic (no tool = show selection, with tool = skip to describe)
-  - [ ] 2.5 Build InputSpec dynamically based on current step
-  - [ ] 2.6 Build ProgressInfo based on current position
+- [x] **Task 2: Create session route** (AC: #1, #2, #3)
+  - [x] 2.1 Create `app/api/routes/session.py`
+  - [x] 2.2 Implement `POST /api/session/start` endpoint
+  - [x] 2.3 Generate UUID for sessionId using `uuid.uuid4()`
+  - [x] 2.4 Implement tool selection logic (no tool = show selection, with tool = skip to describe)
+  - [x] 2.5 Build InputSpec dynamically based on current step
+  - [x] 2.6 Build ProgressInfo based on current position
 
-- [ ] **Task 3: Register session router** (AC: #1)
-  - [ ] 3.1 Import session router in `app/main.py`
-  - [ ] 3.2 Include router with `/api/session` prefix
+- [x] **Task 3: Register session router** (AC: #1)
+  - [x] 3.1 Import session router in `app/main.py`
+  - [x] 3.2 Include router with `/api/session` prefix
 
-- [ ] **Task 4: Add tool-specific messages** (AC: #3)
-  - [ ] 4.1 Create tool message mapping in constants or config
-  - [ ] 4.2 Return tool-specific "What's happening with {tool}?" message
+- [x] **Task 4: Add tool-specific messages** (AC: #3)
+  - [x] 4.1 Create tool message mapping in constants or config
+  - [x] 4.2 Return tool-specific "What's happening with {tool}?" message
 
-- [ ] **Task 5: Write comprehensive tests** (AC: #1, #2, #3, #4, #5)
-  - [ ] 5.1 Create `tests/api/routes/test_session.py` (extend if exists)
-  - [ ] 5.2 Test empty body returns tool selection
-  - [ ] 5.3 Test response contains all required fields
-  - [ ] 5.4 Test sessionId is valid UUID format
-  - [ ] 5.5 Test two sessions have different sessionIds
-  - [ ] 5.6 Test pre-selected tool skips to describe issue step
-  - [ ] 5.7 Test each valid tool value works
-  - [ ] 5.8 Test invalid tool returns 422
-  - [ ] 5.9 Test response uses camelCase keys
-  - [ ] 5.10 Test input options match expected values
+- [x] **Task 5: Write comprehensive tests** (AC: #1, #2, #3, #4, #5)
+  - [x] 5.1 Create `tests/api/routes/test_session.py` (extend if exists)
+  - [x] 5.2 Test empty body returns tool selection
+  - [x] 5.3 Test response contains all required fields
+  - [x] 5.4 Test sessionId is valid UUID format
+  - [x] 5.5 Test two sessions have different sessionIds
+  - [x] 5.6 Test pre-selected tool skips to describe issue step
+  - [x] 5.7 Test each valid tool value works
+  - [x] 5.8 Test invalid tool returns 422
+  - [x] 5.9 Test response uses camelCase keys
+  - [x] 5.10 Test input options match expected values
 
-- [ ] **Task 6: Update package exports** (AC: all)
-  - [ ] 6.1 Update `app/schemas/__init__.py` with session exports
-  - [ ] 6.2 Update `app/api/routes/__init__.py` with session router export
+- [x] **Task 6: Update package exports** (AC: all)
+  - [x] 6.1 Update `app/schemas/__init__.py` with session exports
+  - [x] 6.2 Update `app/api/routes/__init__.py` with session router export
 
 ---
 
@@ -611,10 +611,37 @@ async def start_session(...) -> SessionResponse:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A - Implementation completed without issues.
+
 ### Completion Notes List
 
+- Implemented `ToolType` enum with 5 valid tool values: jira_cloud, jira_align, confluence, miro, not_sure
+- Implemented `SessionStartRequest` schema with optional tool field for pre-selection
+- Created `POST /api/session/start` endpoint that returns tool selection (radio input) or skips to issue description
+- Used `Annotated[..., Body()]` pattern to satisfy ruff B008 linting rule
+- Tool messages configured in `TOOL_MESSAGES` dict with tool-specific prompts
+- 36 new tests added (12 schema tests + 24 endpoint tests), all passing
+- Enabled 4 integration tests in test_session.py that were previously skipped
+- Total test suite: 212 passed, 3 skipped (skipped tests are for future stories 1.7, 1.8)
+
 ### File List
+
+**New files:**
+- `app/api/routes/session.py` - Session start endpoint
+- `tests/api/routes/test_session_start.py` - Unit tests for session start
+- `tests/schemas/test_session_start_request.py` - Unit tests for SessionStartRequest and ToolType
+
+**Modified files:**
+- `app/schemas/session.py` - Added ToolType enum and SessionStartRequest model
+- `app/schemas/__init__.py` - Added exports for SessionStartRequest and ToolType
+- `app/api/routes/__init__.py` - Added session module export
+- `app/main.py` - Registered session router
+- `tests/api/routes/test_session.py` - Enabled integration tests for session start
+
+### Change Log
+
+- 2026-01-18: Implemented story 1-6-session-start-endpoint-tool-first (Session Start Endpoint)
