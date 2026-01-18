@@ -1,6 +1,6 @@
 # Story 1.5: Health Endpoint
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -43,37 +43,37 @@ So that **I can verify the service is running**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create health response schema** (AC: #1, #3)
-  - [ ] 1.1 Create `app/schemas/health.py`
-  - [ ] 1.2 Define `HealthResponse` model inheriting from `CamelModel`
-  - [ ] 1.3 Add `status: str`, `version: str`, `timestamp: datetime` fields
+- [x] **Task 1: Create health response schema** (AC: #1, #3)
+  - [x] 1.1 Create `app/schemas/health.py`
+  - [x] 1.2 Define `HealthResponse` model inheriting from `CamelModel`
+  - [x] 1.3 Add `status: str`, `version: str`, `timestamp: datetime` fields
 
-- [ ] **Task 2: Create health route** (AC: #1, #2)
-  - [ ] 2.1 Create `app/api/routes/health.py`
-  - [ ] 2.2 Implement `GET /health` endpoint
-  - [ ] 2.3 Return hardcoded version from config or constant
-  - [ ] 2.4 Generate timestamp using `datetime.now(UTC)`
+- [x] **Task 2: Create health route** (AC: #1, #2)
+  - [x] 2.1 Create `app/api/routes/health.py`
+  - [x] 2.2 Implement `GET /health` endpoint
+  - [x] 2.3 Return hardcoded version from config or constant
+  - [x] 2.4 Generate timestamp using `datetime.now(UTC)`
 
-- [ ] **Task 3: Register health router in main.py** (AC: #1)
-  - [ ] 3.1 Import health router in `app/main.py`
-  - [ ] 3.2 Include router with appropriate prefix/tags
+- [x] **Task 3: Register health router in main.py** (AC: #1)
+  - [x] 3.1 Import health router in `app/main.py`
+  - [x] 3.2 Include router with appropriate prefix/tags
 
-- [ ] **Task 4: Add version configuration** (AC: #1)
-  - [ ] 4.1 Add `app_version: str = "0.1.0"` to `app/core/config.py` Settings class
-  - [ ] 4.2 Inject version from config into health response
+- [x] **Task 4: Add version configuration** (AC: #1)
+  - [x] 4.1 Add `app_version: str = "0.1.0"` to `app/core/config.py` Settings class
+  - [x] 4.2 Inject version from config into health response
 
-- [ ] **Task 5: Write comprehensive tests** (AC: #1, #2, #3)
-  - [ ] 5.1 Create `tests/api/routes/test_health.py`
-  - [ ] 5.2 Test endpoint returns 200 status code
-  - [ ] 5.3 Test response contains `status: "healthy"`
-  - [ ] 5.4 Test response contains `version` field
-  - [ ] 5.5 Test response contains `timestamp` field in ISO format
-  - [ ] 5.6 Test response uses camelCase keys
-  - [ ] 5.7 Test endpoint responds immediately (no blocking)
+- [x] **Task 5: Write comprehensive tests** (AC: #1, #2, #3)
+  - [x] 5.1 Create `tests/api/routes/test_health.py`
+  - [x] 5.2 Test endpoint returns 200 status code
+  - [x] 5.3 Test response contains `status: "healthy"`
+  - [x] 5.4 Test response contains `version` field
+  - [x] 5.5 Test response contains `timestamp` field in ISO format
+  - [x] 5.6 Test response uses camelCase keys
+  - [x] 5.7 Test endpoint responds immediately (no blocking)
 
-- [ ] **Task 6: Update package exports** (AC: all)
-  - [ ] 6.1 Update `app/schemas/__init__.py` with health exports
-  - [ ] 6.2 Update `app/api/routes/__init__.py` with health router export
+- [x] **Task 6: Update package exports** (AC: all)
+  - [x] 6.1 Update `app/schemas/__init__.py` with health exports
+  - [x] 6.2 Update `app/api/routes/__init__.py` with health router export
 
 ---
 
@@ -337,13 +337,36 @@ This is intentionally a simple story. The health endpoint:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+None
+
 ### Completion Notes List
 
+- Created `app/schemas/health.py` with `HealthResponse` model
+- Created `app/api/routes/health.py` with `GET /health` endpoint
+- Added `app_version` setting to config.py
+- Registered health router in main.py
+- Updated package exports in schemas and routes __init__.py
+- Wrote 8 comprehensive tests in test_health.py
+- Enabled placeholder test in test_session.py
+- All 172 tests pass, lint/format clean
+
 ### File List
+
+**New Files:**
+- app/schemas/health.py
+- app/api/routes/health.py
+- tests/api/routes/test_health.py
+
+**Modified Files:**
+- app/core/config.py (added app_version)
+- app/main.py (added health router)
+- app/schemas/__init__.py (added HealthResponse export)
+- app/api/routes/__init__.py (added health export)
+- tests/api/routes/test_session.py (enabled health test)
 
 ---
 
@@ -352,3 +375,4 @@ This is intentionally a simple story. The health endpoint:
 | Date | Change | Author |
 |------|--------|--------|
 | 2026-01-18 | Story created by SM agent (YOLO mode) | SM Agent (Claude Opus 4.5) |
+| 2026-01-18 | Story implemented - all tasks complete, tests passing | Dev Agent (Claude Opus 4.5) |
