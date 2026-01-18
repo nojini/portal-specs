@@ -44,7 +44,7 @@ development_status:
   epic-1: in-progress
   1-1-project-scaffolding-configuration: done
   1-2-camelmodel-base-core-schemas: done
-  1-3-error-handling-infrastructure: in-progress
+  1-3-error-handling-infrastructure: review
   1-4-structlog-logging-setup: backlog
   1-5-health-endpoint: backlog
   1-6-session-start-endpoint-tool-first: backlog
