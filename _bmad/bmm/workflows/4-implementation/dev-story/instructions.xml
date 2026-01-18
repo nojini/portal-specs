@@ -12,6 +12,11 @@
   <critical>Do NOT schedule a "next session" or request review pauses unless a HALT condition applies. Only Step 6 decides completion.</critical>
   <critical>User skill level ({user_skill_level}) affects conversation style ONLY, not code updates.</critical>
 
+  <!-- CROSS-REPO SPRINT STATUS MANAGEMENT -->
+  <critical>NEVER modify sprint-status.yaml in a local specs submodule. Always update the actual specs repo directly.</critical>
+  <critical>When running from a code repo (backend/frontend), detect the specs repo location and update sprint-status.yaml there.</critical>
+  <critical>After updating sprint-status.yaml in the specs repo, commit the change with message: "chore: update sprint-status for story {{story_key}}"</critical>
+
   <step n="1" goal="Find next ready story and load it" tag="sprint-status">
     <check if="{{story_path}} is provided">
       <action>Use {{story_path}} directly</action>
@@ -188,15 +193,27 @@
   </step>
 
   <step n="4" goal="Mark story in-progress" tag="sprint-status">
-    <check if="{{sprint_status}} file exists">
-      <action>Load the FULL file: {{sprint_status}}</action>
+    <!-- Detect if running from code repo with specs submodule -->
+    <action>Check if current {project-root} contains a specs submodule (./spec directory that is a git submodule)</action>
+    <action>If specs submodule exists, determine the specs repo path:
+      - Check for sibling directory: {project-root}/../*-specs
+      - Or use git submodule config to find remote origin and locate the actual repo
+      - Store as {{specs_repo_path}}
+    </action>
+    <action>Set {{sprint_status_path}} = {{specs_repo_path}}/_bmad-output/implementation-artifacts/sprint-status.yaml (if specs repo found)
+      OR {{sprint_status}} (if running directly in specs repo)</action>
+
+    <check if="{{sprint_status_path}} file exists">
+      <action>Load the FULL file: {{sprint_status_path}}</action>
       <action>Read all development_status entries to find {{story_key}}</action>
       <action>Get current status value for development_status[{{story_key}}]</action>
 
       <check if="current status == 'ready-for-dev' OR review_continuation == true">
         <action>Update the story in the sprint status report to = "in-progress"</action>
+        <action>Save the file in the specs repo (NOT the local submodule)</action>
+        <action>Commit the change in specs repo: git -C {{specs_repo_path}} add -A && git -C {{specs_repo_path}} commit -m "chore: update sprint-status {{story_key}} to in-progress"</action>
         <output>🚀 Starting work on story {{story_key}}
-          Status updated: ready-for-dev → in-progress
+          Status updated: ready-for-dev → in-progress (committed to specs repo)
         </output>
       </check>
 
@@ -215,7 +232,7 @@
       <action>Store {{current_sprint_status}} for later use</action>
     </check>
 
-    <check if="{{sprint_status}} file does NOT exist">
+    <check if="{{sprint_status_path}} file does NOT exist">
       <output>ℹ️ No sprint status file exists - story progress will be tracked in story file only</output>
       <action>Set {{current_sprint_status}} = "no-sprint-tracking"</action>
     </check>
@@ -354,17 +371,18 @@
       - Only permitted story sections were modified
     </action>
 
-    <!-- Mark story ready for review - sprint status conditional -->
-    <check if="{sprint_status} file exists AND {{current_sprint_status}} != 'no-sprint-tracking'">
-      <action>Load the FULL file: {sprint_status}</action>
+    <!-- Mark story ready for review - sprint status in specs repo -->
+    <check if="{{sprint_status_path}} file exists AND {{current_sprint_status}} != 'no-sprint-tracking'">
+      <action>Load the FULL file from specs repo: {{sprint_status_path}}</action>
       <action>Find development_status key matching {{story_key}}</action>
       <action>Verify current status is "in-progress" (expected previous state)</action>
       <action>Update development_status[{{story_key}}] = "review"</action>
-      <action>Save file, preserving ALL comments and structure including STATUS DEFINITIONS</action>
-      <output>✅ Story status updated to "review" in sprint-status.yaml</output>
+      <action>Save file in specs repo, preserving ALL comments and structure including STATUS DEFINITIONS</action>
+      <action>Commit the change in specs repo: git -C {{specs_repo_path}} add -A && git -C {{specs_repo_path}} commit -m "chore: update sprint-status {{story_key}} to review"</action>
+      <output>✅ Story status updated to "review" in sprint-status.yaml (committed to specs repo)</output>
     </check>
 
-    <check if="{sprint_status} file does NOT exist OR {{current_sprint_status}} == 'no-sprint-tracking'">
+    <check if="{{sprint_status_path}} file does NOT exist OR {{current_sprint_status}} == 'no-sprint-tracking'">
       <output>ℹ️ Story status updated to "review" in story file (no sprint tracking configured)</output>
     </check>
 

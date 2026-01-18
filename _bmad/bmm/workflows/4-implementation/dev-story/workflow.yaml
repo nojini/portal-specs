@@ -22,4 +22,9 @@ implementation_artifacts: "{config_source}:implementation_artifacts"
 sprint_status: "{implementation_artifacts}/sprint-status.yaml"
 project_context: "**/project-context.md"
 
+# Cross-repo sprint status management
+# When running from a code repo (backend/frontend), sprint-status.yaml lives in the specs repo.
+# The workflow must update the specs repo directly, NOT the local submodule.
+specs_repo_path: "" # Auto-discovered: sibling directory named *-specs or parent of submodule origin
+
 standalone: true
