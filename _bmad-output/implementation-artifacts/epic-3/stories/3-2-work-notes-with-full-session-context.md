@@ -1,6 +1,6 @@
 # Story 3.2: Work Notes with Full Session Context
 
-Status: ready-for-dev
+Status: review
 
 ## Story
 
@@ -28,37 +28,37 @@ So that I don't repeat failed diagnostic steps.
 
 ## Tasks / Subtasks
 
-- [ ] Task 1: Create WorkNotes Pydantic models (AC: 1, 2)
-  - [ ] 1.1: Create `WorkNoteEntry` model with timestamp, entry_type, description, status, details
-  - [ ] 1.2: Create `WorkNotes` container model with entries list and builder methods
-  - [ ] 1.3: Create `WorkNoteEntryType` enum (diagnostic, user_interaction, api_call, auto_fix, flow_step)
-  - [ ] 1.4: Create `WorkNoteStatus` enum (passed, failed, timeout, pending)
-  - [ ] 1.5: Write unit tests for work note models
+- [x] Task 1: Create WorkNotes Pydantic models (AC: 1, 2)
+  - [x] 1.1: Create `WorkNoteEntry` model with timestamp, entry_type, description, status, details
+  - [x] 1.2: Create `WorkNotes` container model with entries list and builder methods
+  - [x] 1.3: Create `WorkNoteEntryType` enum (diagnostic, user_interaction, api_call, auto_fix, flow_step)
+  - [x] 1.4: Create `WorkNoteStatus` enum (passed, failed, timeout, pending)
+  - [x] 1.5: Write unit tests for work note models
 
-- [ ] Task 2: Implement WorkNotesBuilder utility (AC: 1, 2, 3)
-  - [ ] 2.1: Create `WorkNotesBuilder` class with fluent API
-  - [ ] 2.2: Add `add_diagnostic_step()` method with status tracking
-  - [ ] 2.3: Add `add_user_interaction()` method for Q&A pairs
-  - [ ] 2.4: Add `add_api_call()` method with response sanitization
-  - [ ] 2.5: Add `add_auto_fix_attempt()` method with result tracking
-  - [ ] 2.6: Add `add_flow_step()` method
-  - [ ] 2.7: Write unit tests for builder methods
+- [x] Task 2: Implement WorkNotesBuilder utility (AC: 1, 2, 3)
+  - [x] 2.1: Create `WorkNotesBuilder` class with fluent API
+  - [x] 2.2: Add `add_diagnostic_step()` method with status tracking
+  - [x] 2.3: Add `add_user_interaction()` method for Q&A pairs
+  - [x] 2.4: Add `add_api_call()` method with response sanitization
+  - [x] 2.5: Add `add_auto_fix_attempt()` method with result tracking
+  - [x] 2.6: Add `add_flow_step()` method
+  - [x] 2.7: Write unit tests for builder methods
 
-- [ ] Task 3: Implement sanitization and truncation (AC: 3, 4)
-  - [ ] 3.1: Create `sanitize_response()` helper to remove secrets/tokens
-  - [ ] 3.2: Create `truncate_work_notes()` method with character limit (default: 4000 chars)
-  - [ ] 3.3: Ensure truncation preserves most recent entries and adds "[truncated]" indicator
-  - [ ] 3.4: Write unit tests for sanitization and truncation
+- [x] Task 3: Implement sanitization and truncation (AC: 3, 4)
+  - [x] 3.1: Create `sanitize_response()` helper to remove secrets/tokens
+  - [x] 3.2: Create `truncate_work_notes()` method with character limit (default: 4000 chars)
+  - [x] 3.3: Ensure truncation preserves most recent entries and adds "[truncated]" indicator
+  - [x] 3.4: Write unit tests for sanitization and truncation
 
-- [ ] Task 4: Integrate with TicketPayload (AC: 1, 2)
-  - [ ] 4.1: Add `work_notes: str | None` field to TicketPayload schema
-  - [ ] 4.2: Add `to_formatted_string()` method to WorkNotes for ServiceNow format
-  - [ ] 4.3: Update TicketPayload tests
+- [x] Task 4: Integrate with TicketPayload (AC: 1, 2)
+  - [x] 4.1: Add `work_notes: str | None` field to TicketPayload schema
+  - [x] 4.2: Add `to_formatted_string()` method to WorkNotes for ServiceNow format
+  - [x] 4.3: Update TicketPayload tests
 
-- [ ] Task 5: Integrate with ServiceNow client (AC: 1, 2, 3, 4)
-  - [ ] 5.1: Update `create_ticket_from_payload()` to include work_notes in logged payload
-  - [ ] 5.2: Log work notes to structlog for verification
-  - [ ] 5.3: Write integration tests verifying work notes flow
+- [x] Task 5: Integrate with ServiceNow client (AC: 1, 2, 3, 4)
+  - [x] 5.1: Update `create_ticket_from_payload()` to include work_notes in logged payload
+  - [x] 5.2: Log work notes to structlog for verification
+  - [x] 5.3: Write integration tests verifying work notes flow
 
 ## Dev Notes
 
@@ -282,10 +282,25 @@ Recent commits show consistent patterns:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
 ### Completion Notes List
 
+- Task 1: Created `app/schemas/work_notes.py` with `WorkNoteEntry`, `WorkNotes`, `WorkNoteEntryType`, `WorkNoteStatus`. 23 unit tests in `tests/schemas/test_work_notes.py`. All pass.
+- Task 2: Created `app/services/work_notes_builder.py` with fluent `WorkNotesBuilder` class. Methods: add_diagnostic_step, add_user_interaction, add_api_call (with sanitize_response), add_auto_fix_attempt, add_flow_step, build. 25 unit tests.
+- Task 3: Added `truncate_work_notes()` function with MAX_WORK_NOTES_LENGTH=4000. Added 20 unit tests for sanitize_response and truncate_work_notes. Total 45 tests in test_work_notes_builder.py. All pass.
+- Task 4: Added `to_formatted_string(session_id)` method to WorkNotes. Added `work_notes: str | None` field to TicketPayload. 8 new tests for to_formatted_string, 3 new tests for TicketPayload work_notes. All pass.
+- Task 5: Updated ServiceNowClient.create_ticket_from_payload() to log work_notes_length. 4 new tests for work notes integration. Total 20 ServiceNow tests pass.
+
 ### File List
+
+- app/schemas/work_notes.py (new)
+- app/schemas/ticket.py (modified)
+- tests/schemas/test_work_notes.py (new)
+- tests/schemas/test_ticket.py (modified)
+- app/services/work_notes_builder.py (new)
+- tests/services/test_work_notes_builder.py (new)
+- app/services/tools/servicenow.py (modified)
+- tests/services/tools/test_servicenow.py (modified)
