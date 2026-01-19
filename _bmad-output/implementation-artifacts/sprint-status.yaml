@@ -94,7 +94,7 @@ development_status:
   4-3-ai-classification-for-jira: review
   4-4-jira-flow-definitions-core-set: review
   4-5-jira-diagnostics-mock: review
-  4-6-real-jira-api-spike: backlog
+  4-6-real-jira-api-spike: ready-for-dev
   4-7-e2e-jira-journey-verification: backlog
   epic-4-retrospective: optional
 
