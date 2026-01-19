@@ -1,6 +1,6 @@
 # Story 2a.10: "Not Sure" Tool Classification
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -486,11 +486,29 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- Added AVAILABLE_TOOLS constant and format_tools_for_prompt() to issue_types.py
+- Created NOT_SURE_CLASSIFICATION_PROMPT_TEMPLATE and build_not_sure_prompt() in prompts.py
+- Updated build_classification_prompt() to handle None/"not_sure" tool
+- Added needs_clarification and clarifying_question fields to ClassificationResult
+- Updated IssueClassifier.classify_issue() to handle not_sure case
+- Added NOT_SURE_CONFIDENCE_THRESHOLD = 0.60
+- Auto-generates clarifying question when AI doesn't provide one
+- All 459 tests pass (15 new tests for not_sure)
+
 ### File List
+
+- app/core/issue_types.py (MODIFIED - added AVAILABLE_TOOLS, format_tools_for_prompt)
+- app/services/prompts.py (MODIFIED - added not_sure prompt template)
+- app/schemas/classification.py (MODIFIED - added new fields)
+- app/services/issue_classifier.py (MODIFIED - not_sure handling)
+- tests/services/test_prompts.py (MODIFIED - 7 new tests)
+- tests/services/test_issue_classifier.py (MODIFIED - 8 new tests)
 
