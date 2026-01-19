@@ -90,7 +90,7 @@ development_status:
   # Epic 4: Jira Cloud Expansion
   epic-4: in-progress
   4-1-mock-jira-cloud-adapter: review
-  4-2-jira-options-endpoint: ready-for-dev
+  4-2-jira-options-endpoint: in-progress
   4-3-ai-classification-for-jira: backlog
   4-4-jira-flow-definitions-core-set: backlog
   4-5-jira-diagnostics-mock: backlog
