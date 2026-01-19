@@ -82,7 +82,7 @@ development_status:
   # Epic 3: ServiceNow Robustness
   epic-3: in-progress
   3-1-servicenow-ticket-schema-validation: review
-  3-2-work-notes-with-full-session-context: ready-for-dev
+  3-2-work-notes-with-full-session-context: in-progress
   3-3-email-fallback-on-api-failure: backlog
   3-4-auto-ticket-on-apperror: backlog
   epic-3-retrospective: optional
