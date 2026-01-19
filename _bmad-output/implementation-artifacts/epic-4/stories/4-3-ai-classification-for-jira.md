@@ -1,6 +1,6 @@
 # Story 4.3: AI Classification for Jira
 
-Status: ready-for-dev
+Status: completed
 
 ---
 
@@ -334,3 +334,45 @@ Epic 4 belongs to TOOLS-377:
 - [Source: _bmad-output/project-context.md#Python Rules]
 - [Source: _bmad-output/implementation-artifacts/epic-2a/stories/2a-2-issue-classification-tool-scoped.md]
 - [Source: _bmad-output/implementation-artifacts/epic-4/stories/4-2-jira-options-endpoint.md]
+
+---
+
+## Dev Agent Record
+
+### Agent Model Used
+
+claude-opus-4-5-20251101
+
+### Debug Log References
+
+None - implementation proceeded without errors.
+
+### Completion Notes List
+
+1. **Added JIRA_ISSUE_TYPES** to `app/core/issue_types.py` with:
+   - `no_jira_access` - User cannot access Jira at all
+   - `missing_project_access` - User expects a role on a project but doesn't have it (extracts project_name, expected_role)
+   - `general` - Other Jira issues
+2. **Updated `get_issue_types_for_tool()`** to include "jira" and "jira_cloud" aliases
+3. **Updated MOCK_ISSUE_TYPES** in issue_classifier.py to return proper Jira issue types
+4. **Created 22 new tests** in `tests/core/test_issue_types.py` for issue type definitions
+5. **Added 5 Jira prompt tests** in `tests/services/test_prompts.py`
+6. **Added 6 Jira classification tests** in `tests/services/test_issue_classifier.py`
+7. **Fixed test isolation** by patching settings.use_mock_services = False to use injected mock Bedrock
+8. **All 71 related tests pass** (3 skipped for real API)
+9. **Ruff linter passes** with no errors
+
+### File List
+
+**Modified Files:**
+- `app/core/issue_types.py` - Added JIRA_ISSUE_TYPES and updated get_issue_types_for_tool
+- `app/services/issue_classifier.py` - Updated MOCK_ISSUE_TYPES for Jira
+- `tests/services/test_prompts.py` - Added Jira prompt tests
+- `tests/services/test_issue_classifier.py` - Added Jira classification tests and patch fixture
+
+**New Files:**
+- `tests/core/test_issue_types.py` - Comprehensive tests for issue type definitions
+
+### Change Log
+
+- 2026-01-19: Implemented Jira issue types and classification support per Story 4.3
