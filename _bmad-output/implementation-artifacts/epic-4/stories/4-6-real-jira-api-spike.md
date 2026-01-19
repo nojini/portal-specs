@@ -1,6 +1,6 @@
 # Story 4.6: Real Jira API Spike
 
-Status: ready-for-dev
+Status: review
 
 ---
 
