@@ -1,6 +1,6 @@
 # Story 3.3: Email Fallback on API Failure
 
-Status: ready-for-dev
+Status: review
 
 ## Story
 
@@ -23,33 +23,33 @@ So that my issue still gets tracked.
 
 ## Tasks / Subtasks
 
-- [ ] Task 1: Create FallbackEmail Pydantic model (AC: 1, 2)
-  - [ ] 1.1: Create `FallbackEmail` schema in `app/schemas/fallback.py` with `to`, `subject`, `body` fields
-  - [ ] 1.2: Add `FallbackEmailConfig` in Settings for support team email address
-  - [ ] 1.3: Write unit tests for FallbackEmail model serialization
+- [x] Task 1: Create FallbackEmail Pydantic model (AC: 1, 2)
+  - [x] 1.1: Create `FallbackEmail` schema in `app/schemas/fallback.py` with `to`, `subject`, `body` fields
+  - [x] 1.2: Add `FallbackEmailConfig` in Settings for support team email address
+  - [x] 1.3: Write unit tests for FallbackEmail model serialization
 
-- [ ] Task 2: Implement FallbackEmailBuilder utility (AC: 2, 3)
-  - [ ] 2.1: Create `app/services/fallback_email_builder.py` with `FallbackEmailBuilder` class
-  - [ ] 2.2: Implement `build_from_ticket_payload()` method that formats TicketPayload into readable email body
-  - [ ] 2.3: Implement subject line generation: `[Auto-Generated] {tool} Issue - {issue_type}`
-  - [ ] 2.4: Ensure email body contains all info for manual ticket creation (tool, issue_type, user_description, clarifying_answers, session_id, work_notes)
-  - [ ] 2.5: Write unit tests for builder methods
+- [x] Task 2: Implement FallbackEmailBuilder utility (AC: 2, 3)
+  - [x] 2.1: Create `app/services/fallback_email_builder.py` with `FallbackEmailBuilder` class
+  - [x] 2.2: Implement `build_from_ticket_payload()` method that formats TicketPayload into readable email body
+  - [x] 2.3: Implement subject line generation: `[Auto-Generated] {tool} Issue - {issue_type}`
+  - [x] 2.4: Ensure email body contains all info for manual ticket creation (tool, issue_type, user_description, clarifying_answers, session_id, work_notes)
+  - [x] 2.5: Write unit tests for builder methods
 
-- [ ] Task 3: Update ErrorResponse schema (AC: 1)
-  - [ ] 3.1: Add `fallback_email: FallbackEmail | None` field to ErrorResponse in `app/schemas/errors.py`
-  - [ ] 3.2: Update ErrorResponse tests
+- [x] Task 3: Update ErrorResponse schema (AC: 1)
+  - [x] 3.1: Add `fallback_email: FallbackEmail | None` field to ErrorResponse in `app/schemas/errors.py`
+  - [x] 3.2: Update ErrorResponse tests
 
-- [ ] Task 4: Integrate with global error handler (AC: 1, 4)
-  - [ ] 4.1: Update `app/core/error_handlers.py` to generate fallback email when ServiceNow fails
-  - [ ] 4.2: Ensure structlog captures error details, attempted payload, and session_id
-  - [ ] 4.3: Set `fallback_action: "email_support"` in response
-  - [ ] 4.4: Include generated `fallback_email` object in response
-  - [ ] 4.5: Write integration tests for error handler fallback path
+- [x] Task 4: Integrate with global error handler (AC: 1, 4)
+  - [x] 4.1: Update `app/core/error_handlers.py` to generate fallback email when ServiceNow fails
+  - [x] 4.2: Ensure structlog captures error details, attempted payload, and session_id
+  - [x] 4.3: Set `fallback_action: "email_support"` in response
+  - [x] 4.4: Include generated `fallback_email` object in response
+  - [x] 4.5: Write integration tests for error handler fallback path
 
-- [ ] Task 5: Update MockServiceNowClient for testing (AC: 1, 4)
-  - [ ] 5.1: Add configurable failure mode to MockServiceNowClient
-  - [ ] 5.2: Support simulation of timeout, 5xx, and auth errors
-  - [ ] 5.3: Write tests verifying fallback triggers on each failure type
+- [x] Task 5: Update MockServiceNowClient for testing (AC: 1, 4)
+  - [x] 5.1: Add configurable failure mode to MockServiceNowClient
+  - [x] 5.2: Support simulation of timeout, 5xx, and auth errors
+  - [x] 5.3: Write tests verifying fallback triggers on each failure type
 
 ## Dev Notes
 
@@ -402,10 +402,37 @@ Recent commits show consistent patterns:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A - Clean implementation, no debug issues.
+
 ### Completion Notes List
 
+1. Created `app/schemas/fallback.py` with FallbackEmail Pydantic model
+2. Added `support_email` setting to `app/core/config.py`
+3. Created `app/services/fallback_email_builder.py` with FallbackEmailBuilder class
+4. Updated `app/schemas/errors.py` to add fallback_email field to ErrorResponse
+5. Updated `app/core/error_handlers.py` to generate fallback emails automatically
+6. Added failure modes to `app/services/tools/servicenow.py` (timeout, server_error, auth_error)
+7. Created comprehensive tests: 7 (fallback schema) + 21 (builder) + 2 (errors) + 8 (error handlers) + 12 (servicenow failure) + 2 (config) = 52 new tests
+8. All Acceptance Criteria verified through tests
+
 ### File List
+
+**New Files:**
+- `app/schemas/fallback.py` - FallbackEmail schema
+- `app/services/fallback_email_builder.py` - Builder utility
+- `tests/schemas/test_fallback.py` - Schema tests (7 tests)
+- `tests/services/test_fallback_email_builder.py` - Builder tests (21 tests)
+
+**Modified Files:**
+- `app/core/config.py` - Added support_email setting
+- `app/schemas/errors.py` - Added fallback_email field
+- `app/core/error_handlers.py` - Integrated fallback email generation
+- `app/services/tools/servicenow.py` - Added failure modes
+- `tests/schemas/test_errors.py` - Added fallback_email tests
+- `tests/core/test_error_handlers.py` - Added fallback email integration tests
+- `tests/services/tools/test_servicenow.py` - Added failure mode tests
+- `tests/core/test_config.py` - Added support_email tests
