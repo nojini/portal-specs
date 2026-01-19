@@ -23,7 +23,8 @@
 | 1-5 | Health Endpoint | epic-1/stories/1-5-health-endpoint.md | review | backend |
 | 1-6 | Session Start Endpoint | epic-1/stories/1-6-session-start-endpoint-tool-first.md | ready-for-dev | backend |
 | 1-7 | Session Respond Endpoint | epic-1/stories/1-7-session-respond-endpoint.md | review | backend |
-| 1-8 | Session Restore Endpoint | epic-1/stories/1-8-session-restore-endpoint.md | ready-for-dev | backend |
+| 1-8 | Session Restore Endpoint | epic-1/stories/1-8-session-restore-endpoint.md | review | backend |
+| 2a-1 | Bedrock Service Integration | epic-2a/stories/2a-1-bedrock-service-integration.md | ready-for-dev | backend |
 
 ## Sprint Status
 
@@ -78,19 +79,23 @@ gto-agile-tooling-portal-specs/
 │   │           ├── 1-5-*.md (review)
 │   │           ├── 1-6-*.md (ready-for-dev)
 │   │           ├── 1-7-*.md (review)
-│   │           └── 1-8-*.md (ready-for-dev)
+│   │           └── 1-8-*.md (review)
+│   │
+│   └── epic-2a/
+│       └── stories/
+│           └── 2a-1-*.md (ready-for-dev)
 │   │
 │   └── project-context.md     (COMPLETE)
 │
 ├── frontend (consumes: PRD, UI/UX, API, frontend-stories)
-│   └── [SYNCED] 057d2c5
+│   └── [SYNCED] 46994ae
 │
 └── backend (consumes: PRD, Arch, API, data-models, backend-stories)
-    └── [SYNCED] 057d2c5
+    └── [SYNCED] 46994ae
 ```
 
 ## Next Implementation Steps
 
-1. **Stories 1.3-1.5, 1.7** — In review (error handling, logging, health, respond endpoints)
+1. **Stories 1.3-1.5, 1.7, 1.8** — In review (error handling, logging, health, respond/restore endpoints)
 2. **Story 1.6** — Session Start endpoint (ready-for-dev)
-3. **Story 1.8** — Session Restore endpoint (ready-for-dev)
+3. **Story 2a.1** — Bedrock Service Integration (ready-for-dev)
