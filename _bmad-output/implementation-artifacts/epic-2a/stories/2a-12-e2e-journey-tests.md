@@ -1,6 +1,6 @@
 # Story 2a.12: E2E Journey Tests
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -71,31 +71,31 @@ curl -X POST /api/session/respond -d '{"sessionId":"...","latestAnswer":"Somethi
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create E2E test fixtures** (AC: #1, #2)
-  - [ ] 1.1 Create `tests/e2e/__init__.py`
-  - [ ] 1.2 Create test client fixture
-  - [ ] 1.3 Mock Bedrock for predictable classification
+- [x] **Task 1: Create E2E test fixtures** (AC: #1, #2)
+  - [x] 1.1 Create `tests/e2e/__init__.py`
+  - [x] 1.2 Create test client fixture
+  - [x] 1.3 Mock Bedrock for predictable classification
 
-- [ ] **Task 2: Implement Maria's journey test** (AC: #1)
-  - [ ] 2.1 Test session start
-  - [ ] 2.2 Test tool selection (confluence)
-  - [ ] 2.3 Test issue description
-  - [ ] 2.4 Verify flow step response
+- [x] **Task 2: Implement Maria's journey test** (AC: #1)
+  - [x] 2.1 Test session start
+  - [x] 2.2 Test tool selection (confluence)
+  - [x] 2.3 Test issue description
+  - [x] 2.4 Verify flow step response
 
-- [ ] **Task 3: Implement David's journey test** (AC: #2)
-  - [ ] 3.1 Test session start
-  - [ ] 3.2 Test "not_sure" selection
-  - [ ] 3.3 Test vague description
-  - [ ] 3.4 Verify classification response
+- [x] **Task 3: Implement David's journey test** (AC: #2)
+  - [x] 3.1 Test session start
+  - [x] 3.2 Test "not_sure" selection
+  - [x] 3.3 Test vague description
+  - [x] 3.4 Verify classification response
 
-- [ ] **Task 4: Test session lifecycle** (AC: #3, #4, #5)
-  - [ ] 4.1 Test start returns tool selection
-  - [ ] 4.2 Test tool selection transitions correctly
-  - [ ] 4.3 Test classification is triggered
+- [x] **Task 4: Test session lifecycle** (AC: #3, #4, #5)
+  - [x] 4.1 Test start returns tool selection
+  - [x] 4.2 Test tool selection transitions correctly
+  - [x] 4.3 Test classification is triggered
 
-- [ ] **Task 5: Verify and finalize** (AC: all)
-  - [ ] 5.1 Run full test suite - ensure no regressions
-  - [ ] 5.2 Run ruff linter - ensure passes
+- [x] **Task 5: Verify and finalize** (AC: all)
+  - [x] 5.1 Run full test suite - ensure no regressions
+  - [x] 5.2 Run ruff linter - ensure passes
 
 ---
 
@@ -343,11 +343,25 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- Created tests/e2e/__init__.py and tests/e2e/test_journeys.py
+- Implemented 14 E2E journey tests covering Maria and David personas
+- Updated app/api/routes/session.py to wire /respond to SessionService
+- Session routes now call AI classification and flow engine
+- Updated tests/api/routes/test_session_respond.py to mock Bedrock
+- All 488 tests pass, linter passes
+
 ### File List
+
+- tests/e2e/__init__.py (NEW)
+- tests/e2e/test_journeys.py (NEW)
+- app/api/routes/session.py (MODIFIED - wired to SessionService)
+- tests/api/routes/test_session_respond.py (MODIFIED - added Bedrock mock)
 
