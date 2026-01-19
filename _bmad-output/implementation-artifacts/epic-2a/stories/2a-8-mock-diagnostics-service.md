@@ -1,6 +1,6 @@
 # Story 2a.8: Mock Diagnostics Service
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -668,11 +668,27 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- DiagnosticsService implemented with parallel execution via asyncio.gather()
+- Timeout handling with asyncio.wait_for() and 6-second default
+- Mock result configuration for testing scenarios
+- Results sorted by check.order for consistent output
+- All 10 unit tests passing
+- Full test suite: 436 passed, 7 skipped
+
 ### File List
+
+- app/schemas/diagnostics.py (NEW)
+- app/services/diagnostics.py (NEW)
+- app/api/deps.py (MODIFIED - added get_diagnostics_service)
+- app/schemas/__init__.py (MODIFIED - export schemas)
+- app/services/__init__.py (MODIFIED - export service)
+- tests/services/test_diagnostics.py (NEW)
 
