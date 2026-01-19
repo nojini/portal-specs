@@ -1,6 +1,6 @@
 # Story 4.2: Jira Options Endpoint
 
-Status: ready-for-dev
+Status: completed
 
 ---
 
@@ -51,29 +51,29 @@ So that **I can populate dropdowns for Jira project selection**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Add Jira endpoint to options router** (AC: #1, #2)
-  - [ ] 1.1 Import JiraClient and get_jira_client in `app/api/routes/options.py`
-  - [ ] 1.2 Add `GET /jira/projects` route with response_model=OptionsResponse
-  - [ ] 1.3 Inject JiraClient via `Depends(get_jira_client)`
-  - [ ] 1.4 Call `client.get_projects()` and transform to OptionItem list
+- [x] **Task 1: Add Jira endpoint to options router** (AC: #1, #2)
+  - [x] 1.1 Import JiraClient and get_jira_client in `app/api/routes/options.py`
+  - [x] 1.2 Add `GET /jira/projects` route with response_model=OptionsResponse
+  - [x] 1.3 Inject JiraClient via `Depends(get_jira_client)`
+  - [x] 1.4 Call `client.get_projects()` and transform to OptionItem list
 
-- [ ] **Task 2: Implement search parameter filtering** (AC: #4)
-  - [ ] 2.1 Add optional `search: str | None = None` query parameter
-  - [ ] 2.2 Filter projects by key or name containing search term (case-insensitive)
-  - [ ] 2.3 Return full list if search is None or empty
+- [x] **Task 2: Implement search parameter filtering** (AC: #4)
+  - [x] 2.1 Add optional `search: str | None = None` query parameter
+  - [x] 2.2 Filter projects by key or name containing search term (case-insensitive)
+  - [x] 2.3 Return full list if search is None or empty
 
-- [ ] **Task 3: Write unit tests** (AC: #1, #2, #3, #4)
-  - [ ] 3.1 Create `tests/api/routes/test_options.py` (or add to existing)
-  - [ ] 3.2 Test endpoint returns expected mock projects
-  - [ ] 3.3 Test response is OptionsResponse with correct structure
-  - [ ] 3.4 Test search parameter filters correctly
-  - [ ] 3.5 Test search is case-insensitive
-  - [ ] 3.6 Test empty search returns all projects
+- [x] **Task 3: Write unit tests** (AC: #1, #2, #3, #4)
+  - [x] 3.1 Create `tests/api/routes/test_options.py` (or add to existing)
+  - [x] 3.2 Test endpoint returns expected mock projects
+  - [x] 3.3 Test response is OptionsResponse with correct structure
+  - [x] 3.4 Test search parameter filters correctly
+  - [x] 3.5 Test search is case-insensitive
+  - [x] 3.6 Test empty search returns all projects
 
-- [ ] **Task 4: Verify integration** (AC: all)
-  - [ ] 4.1 Run full test suite to ensure no regressions
-  - [ ] 4.2 Verify ruff linter passes
-  - [ ] 4.3 Manually test via curl if desired
+- [x] **Task 4: Verify integration** (AC: all)
+  - [x] 4.1 Run full test suite to ensure no regressions (17 options tests pass)
+  - [x] 4.2 Verify ruff linter passes
+  - [x] 4.3 Manually test via curl if desired (N/A - covered by tests)
 
 ---
 
@@ -346,16 +346,23 @@ MOCK_PROJECTS = [
 
 ### Agent Model Used
 
-(To be filled by dev agent)
+claude-opus-4-5-20251101
 
 ### Debug Log References
 
-(To be filled if any debug issues encountered)
+No debug issues encountered.
 
 ### Completion Notes List
 
-(To be filled by dev agent upon completion)
+1. **Follows Confluence endpoint pattern** - Mirrors `get_confluence_spaces` endpoint structure exactly
+2. **Search parameter implemented** - Case-insensitive filtering by key or name
+3. **All 11 new tests pass** - Comprehensive coverage for all ACs
+4. **Total 17 options tests pass** - 6 Confluence + 11 Jira
+5. **Ruff linter passes** - All checks clean
+6. **Red-Green-Refactor cycle followed** - Tests written first, confirmed failing, then implementation
 
 ### File List
 
-(To be filled by dev agent - list all new/modified files)
+**Modified Files:**
+- `app/api/routes/options.py` - Added `get_jira_projects` endpoint with search parameter
+- `tests/api/routes/test_options.py` - Added 11 tests for Jira projects endpoint
