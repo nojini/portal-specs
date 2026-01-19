@@ -1,6 +1,6 @@
 # Story 3.1: ServiceNow Ticket Schema & Validation
 
-Status: ready-for-dev
+Status: review
 
 ## Story
 
