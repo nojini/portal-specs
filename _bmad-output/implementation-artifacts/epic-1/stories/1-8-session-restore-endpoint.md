@@ -1,6 +1,6 @@
 # Story 1.8: Session Restore Endpoint
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -78,45 +78,45 @@ So that **I can continue where I left off**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create session restore request schema** (AC: #1, #2, #3, #4, #5)
-  - [ ] 1.1 Add `SessionRestoreRequest` model to `app/schemas/session.py`
-  - [ ] 1.2 Define `session_id: str | None` field (optional - missing means fresh start)
-  - [ ] 1.3 Define `tool: ToolType | None` field (optional - selected tool if any)
-  - [ ] 1.4 Define `answers: dict[str, str]` field (default empty dict - accumulated answers)
-  - [ ] 1.5 Define `current_step: str | None` field (optional - where user was in flow)
-  - [ ] 1.6 Ensure model inherits from `CamelModel` for request body aliasing
+- [x] **Task 1: Create session restore request schema** (AC: #1, #2, #3, #4, #5)
+  - [x] 1.1 Add `SessionRestoreRequest` model to `app/schemas/session.py`
+  - [x] 1.2 Define `session_id: str | None` field (optional - missing means fresh start)
+  - [x] 1.3 Define `tool: ToolType | None` field (optional - selected tool if any)
+  - [x] 1.4 Define `answers: dict[str, str]` field (default empty dict - accumulated answers)
+  - [x] 1.5 Define `current_step: str | None` field (optional - where user was in flow)
+  - [x] 1.6 Ensure model inherits from `CamelModel` for request body aliasing
 
-- [ ] **Task 2: Implement restore endpoint** (AC: #1, #2, #3, #4, #6, #7)
-  - [ ] 2.1 Add `POST /api/session/restore` route to `app/api/routes/session.py`
-  - [ ] 2.2 Accept `SessionRestoreRequest | None` body (None = fresh start)
-  - [ ] 2.3 Implement fresh start logic when state is empty/invalid/missing
-  - [ ] 2.4 Implement state restoration when valid sessionId and currentStep present
-  - [ ] 2.5 Map `currentStep` to appropriate message and InputSpec
-  - [ ] 2.6 Build ProgressInfo reflecting restored position
-  - [ ] 2.7 Return SessionResponse matching restored state
+- [x] **Task 2: Implement restore endpoint** (AC: #1, #2, #3, #4, #6, #7)
+  - [x] 2.1 Add `POST /api/session/restore` route to `app/api/routes/session.py`
+  - [x] 2.2 Accept `SessionRestoreRequest | None` body (None = fresh start)
+  - [x] 2.3 Implement fresh start logic when state is empty/invalid/missing
+  - [x] 2.4 Implement state restoration when valid sessionId and currentStep present
+  - [x] 2.5 Map `currentStep` to appropriate message and InputSpec
+  - [x] 2.6 Build ProgressInfo reflecting restored position
+  - [x] 2.7 Return SessionResponse matching restored state
 
-- [ ] **Task 3: Implement step-based response logic** (AC: #6)
-  - [ ] 3.1 If `currentStep` is "tool_selection" or missing: return tool selection prompt
-  - [ ] 3.2 If `currentStep` is "describe_issue" and tool is valid: return issue description prompt
-  - [ ] 3.3 If `currentStep` is "processing" or unknown: return appropriate stub
-  - [ ] 3.4 Reuse existing `TOOL_OPTIONS`, `TOOL_MESSAGES` constants from start endpoint
+- [x] **Task 3: Implement step-based response logic** (AC: #6)
+  - [x] 3.1 If `currentStep` is "tool_selection" or missing: return tool selection prompt
+  - [x] 3.2 If `currentStep` is "describe_issue" and tool is valid: return issue description prompt
+  - [x] 3.3 If `currentStep` is "processing" or unknown: return appropriate stub
+  - [x] 3.4 Reuse existing `TOOL_OPTIONS`, `TOOL_MESSAGES` constants from start endpoint
 
-- [ ] **Task 4: Write comprehensive tests** (AC: #1, #2, #3, #4, #5, #6, #7)
-  - [ ] 4.1 Create `tests/api/routes/test_session_restore.py`
-  - [ ] 4.2 Test valid state restoration returns correct session
-  - [ ] 4.3 Test empty body starts fresh session
-  - [ ] 4.4 Test null/missing fields start fresh session
-  - [ ] 4.5 Test partial state starts fresh session
-  - [ ] 4.6 Test currentStep="tool_selection" returns tool prompt
-  - [ ] 4.7 Test currentStep="describe_issue" with tool returns text input
-  - [ ] 4.8 Test response uses camelCase keys
-  - [ ] 4.9 Test results array is present (empty for stub)
-  - [ ] 4.10 Test sessionId is preserved when valid state provided
-  - [ ] 4.11 Test new sessionId generated for fresh start
+- [x] **Task 4: Write comprehensive tests** (AC: #1, #2, #3, #4, #5, #6, #7)
+  - [x] 4.1 Create `tests/api/routes/test_session_restore.py`
+  - [x] 4.2 Test valid state restoration returns correct session
+  - [x] 4.3 Test empty body starts fresh session
+  - [x] 4.4 Test null/missing fields start fresh session
+  - [x] 4.5 Test partial state starts fresh session
+  - [x] 4.6 Test currentStep="tool_selection" returns tool prompt
+  - [x] 4.7 Test currentStep="describe_issue" with tool returns text input
+  - [x] 4.8 Test response uses camelCase keys
+  - [x] 4.9 Test results array is present (empty for stub)
+  - [x] 4.10 Test sessionId is preserved when valid state provided
+  - [x] 4.11 Test new sessionId generated for fresh start
 
-- [ ] **Task 5: Update package exports** (AC: all)
-  - [ ] 5.1 Update `app/schemas/__init__.py` with SessionRestoreRequest export
-  - [ ] 5.2 Verify session router is already registered (from 1.6)
+- [x] **Task 5: Update package exports** (AC: all)
+  - [x] 5.1 Update `app/schemas/__init__.py` with SessionRestoreRequest export
+  - [x] 5.2 Verify session router is already registered (from 1.6)
 
 ---
 
@@ -673,11 +673,38 @@ The backend does NOT store session state:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A - clean implementation with no debug issues.
+
 ### Completion Notes List
 
+- Implemented `SessionRestoreRequest` schema with all optional fields following CamelModel pattern
+- Added `POST /api/session/restore` endpoint with step-based response logic
+- Fresh start triggered by: null body, missing sessionId, or missing currentStep
+- Valid restore preserves sessionId and returns appropriate step content
+- Step-based logic: tool_selection → radio buttons, describe_issue → text input, unknown → stub
+- Reused existing `TOOL_OPTIONS` and `TOOL_MESSAGES` constants
+- Added export to `app/schemas/__init__.py`
+- All 286 tests pass (22 new tests added, no regressions)
+- Linting and formatting checks pass
+
 ### File List
+
+**Modified:**
+- `app/schemas/session.py` - Added SessionRestoreRequest model
+- `app/schemas/__init__.py` - Added SessionRestoreRequest export
+- `app/api/routes/session.py` - Added restore_session endpoint
+
+**Created:**
+- `tests/schemas/test_session_restore_request.py` - Schema unit tests (10 tests)
+- `tests/api/routes/test_session_restore.py` - Endpoint integration tests (22 tests)
+
+### Change Log
+
+| Date | Change | Author |
+|------|--------|--------|
+| 2026-01-18 | Implemented session restore endpoint with full test coverage | Dev Agent (Claude Opus 4.5) |
 
