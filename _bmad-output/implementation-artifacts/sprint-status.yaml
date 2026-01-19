@@ -115,7 +115,7 @@ development_status:
   6-1-mock-miro-adapter: review
   6-2-miro-options-endpoints: review
   6-3-ai-classification-for-miro: review
-  6-4-miro-flow-definitions: ready-for-dev
+  6-4-miro-flow-definitions: review
   6-5-mock-kb-lookup-service: backlog
   6-6-kb-integration-in-flows: backlog
   6-7-edge-case-handling: backlog
