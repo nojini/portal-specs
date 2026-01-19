@@ -76,7 +76,7 @@ development_status:
   2b-4-dynamic-input-rendering: review
   2b-5-results-panel-with-live-status: review
   2b-6-input-validation-10-char-minimum: review
-  2b-7-e2e-browser-journey-verification: backlog
+  2b-7-e2e-browser-journey-verification: ready-for-dev
   epic-2b-retrospective: optional
 
   # Epic 3: ServiceNow Robustness
