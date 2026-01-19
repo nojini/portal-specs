@@ -84,7 +84,7 @@ development_status:
   3-1-servicenow-ticket-schema-validation: review
   3-2-work-notes-with-full-session-context: review
   3-3-email-fallback-on-api-failure: review
-  3-4-auto-ticket-on-apperror: backlog
+  3-4-auto-ticket-on-apperror: ready-for-dev
   epic-3-retrospective: optional
 
   # Epic 4: Jira Cloud Expansion
