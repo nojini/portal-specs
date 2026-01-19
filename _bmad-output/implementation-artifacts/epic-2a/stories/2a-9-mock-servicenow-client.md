@@ -1,6 +1,6 @@
 # Story 2a.9: Mock ServiceNow Client
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -471,11 +471,28 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- ServiceNowClient implemented with mock mode support
+- Class-level counter for incrementing mock ticket IDs (MOCK-00001, MOCK-00002, etc.)
+- Full payload logging via structlog
+- CreateTicketRequest and CreateTicketResult schemas
+- reset_mock_counter() for predictable test behavior
+- All 8 unit tests passing
+- Full test suite: 444 passed, 7 skipped
+
 ### File List
+
+- app/schemas/servicenow.py (NEW)
+- app/services/tools/servicenow.py (NEW)
+- app/api/deps.py (MODIFIED - added get_servicenow_client)
+- app/schemas/__init__.py (MODIFIED - export schemas)
+- app/services/tools/__init__.py (MODIFIED - export ServiceNowClient)
+- tests/services/tools/test_servicenow.py (NEW)
 
