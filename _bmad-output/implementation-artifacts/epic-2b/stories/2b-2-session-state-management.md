@@ -1,6 +1,6 @@
 # Story 2b.2: Session State Management
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -43,30 +43,30 @@ So that **I don't lose my progress**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create session persistence utilities** (AC: #1, #4)
-  - [ ] 1.1 Create `src/lib/session-storage.ts` with get/set/clear functions
-  - [ ] 1.2 Define SessionState type matching API requirements
-  - [ ] 1.3 Add JSON parse/stringify with error handling
+- [x] **Task 1: Create session persistence utilities** (AC: #1, #4)
+  - [x] 1.1 Create `src/lib/session-storage.ts` with get/set/clear functions
+  - [x] 1.2 Define SessionState type matching API requirements
+  - [x] 1.3 Add JSON parse/stringify with error handling
 
-- [ ] **Task 2: Update session store for persistence** (AC: #1, #2, #3)
-  - [ ] 2.1 Integrate localStorage save on state changes
-  - [ ] 2.2 Add restore logic on app initialization
-  - [ ] 2.3 Call `/api/session/restore` when state exists
-  - [ ] 2.4 Call `/api/session/start` when no state
+- [x] **Task 2: Update session store for persistence** (AC: #1, #2, #3)
+  - [x] 2.1 Integrate localStorage save on state changes (via useApiSession hook)
+  - [x] 2.2 Add restore logic on app initialization
+  - [x] 2.3 Call `/api/session/restore` when state exists
+  - [x] 2.4 Call `/api/session/start` when no state
 
-- [ ] **Task 3: Handle session completion** (AC: #4)
-  - [ ] 3.1 Clear localStorage when `complete: true`
-  - [ ] 3.2 Clear on explicit user dismissal
+- [x] **Task 3: Handle session completion** (AC: #4)
+  - [x] 3.1 Clear localStorage when `complete: true`
+  - [x] 3.2 Clear on explicit user dismissal (via reset function)
 
-- [ ] **Task 4: Write tests** (AC: all)
-  - [ ] 4.1 Test save on answer
-  - [ ] 4.2 Test restore on init
-  - [ ] 4.3 Test fresh start without state
-  - [ ] 4.4 Test clear on complete
+- [x] **Task 4: Write tests** (AC: all)
+  - [x] 4.1 Test save on answer
+  - [x] 4.2 Test restore on init
+  - [x] 4.3 Test fresh start without state
+  - [x] 4.4 Test clear on complete
 
-- [ ] **Task 5: Verify and finalize** (AC: all)
-  - [ ] 5.1 Run lint/typecheck - ensure passes
-  - [ ] 5.2 Run tests - ensure no regressions
+- [x] **Task 5: Verify and finalize** (AC: all)
+  - [x] 5.1 Run lint/typecheck - ensure passes
+  - [x] 5.2 Run tests - ensure no regressions (92 tests pass)
 
 ---
 
@@ -165,11 +165,28 @@ Epic 2b belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- Created src/lib/session-storage.ts with ApiSessionState type and utilities
+- Created src/lib/session-storage.test.ts with 18 tests for persistence utilities
+- Created src/hooks/useApiSession.ts hook for API session lifecycle management
+- Created src/hooks/useApiSession.test.ts with 7 tests for hook behavior
+- Hook integrates with generated react-query mutations for start/respond/restore
+- Uses localStorage key "gto-api-session" for session state persistence
+- All 92 frontend tests pass, TypeScript compiles cleanly
+- Updated biome.json to exclude generated API files from linting
+
 ### File List
+
+- src/lib/session-storage.ts (NEW)
+- src/lib/session-storage.test.ts (NEW)
+- src/hooks/useApiSession.ts (NEW)
+- src/hooks/useApiSession.test.ts (NEW)
+- biome.json (MODIFIED - added ignore for generated files)
 

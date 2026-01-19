@@ -71,7 +71,7 @@ development_status:
   # Epic 2b: Frontend Integration
   epic-2b: in-progress
   2b-1-api-client-setup-with-orval: review
-  2b-2-session-state-management: ready-for-dev
+  2b-2-session-state-management: review
   2b-3-tool-selection-integration: backlog
   2b-4-dynamic-input-rendering: backlog
   2b-5-results-panel-with-live-status: backlog
