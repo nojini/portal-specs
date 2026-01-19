@@ -92,7 +92,7 @@ development_status:
   4-1-mock-jira-cloud-adapter: review
   4-2-jira-options-endpoint: review
   4-3-ai-classification-for-jira: review
-  4-4-jira-flow-definitions-core-set: backlog
+  4-4-jira-flow-definitions-core-set: ready-for-dev
   4-5-jira-diagnostics-mock: backlog
   4-6-real-jira-api-spike: backlog
   4-7-e2e-jira-journey-verification: backlog
