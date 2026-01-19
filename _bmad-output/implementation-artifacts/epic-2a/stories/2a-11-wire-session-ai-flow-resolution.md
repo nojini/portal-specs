@@ -1,6 +1,6 @@
 # Story 2a.11: Wire Session → AI → Flow → Resolution
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -538,11 +538,27 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- Created SessionStore for in-memory session state management
+- Created SessionService to orchestrate AI classification, flow execution, and actions
+- Implemented process_issue_description() - classifies issue, loads flow, returns first step
+- Implemented process_flow_step() - processes answers, executes actions, returns next step
+- Implemented action handlers for diagnostic, auto_fix, and create_ticket
+- Added dependency injection in deps.py (get_session_store, get_session_service)
+- All 15 new unit tests passing
+- Full test suite: 474 passed, 7 skipped
+
 ### File List
+
+- app/core/session_store.py (NEW)
+- app/services/session_service.py (NEW)
+- app/api/deps.py (MODIFIED - added session store and service)
+- tests/services/test_session_service.py (NEW)
 

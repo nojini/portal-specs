@@ -64,7 +64,7 @@ development_status:
   2a-8-mock-diagnostics-service: review
   2a-9-mock-servicenow-client: review
   2a-10-not-sure-tool-classification: review
-  2a-11-wire-session-ai-flow-resolution: ready-for-dev
+  2a-11-wire-session-ai-flow-resolution: review
   2a-12-e2e-journey-tests: backlog
   epic-2a-retrospective: optional
 
