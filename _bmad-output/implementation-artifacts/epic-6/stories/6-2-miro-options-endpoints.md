@@ -1,6 +1,6 @@
 # Story 6.2: Miro Options Endpoints
 
-Status: ready-for-dev
+Status: review
 
 ---
 
