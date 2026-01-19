@@ -1,6 +1,6 @@
 # Story 2a.3: Mock Confluence Adapter
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -67,54 +67,54 @@ So that **I can test without real API access**.
   - [x] 1.3 Define common async patterns: `_make_request()`, error handling
   - [x] 1.4 Include httpx.AsyncClient setup with timeout from settings
 
-- [ ] **Task 2: Define Confluence schemas** (AC: #3, #4, #6)
-  - [ ] 2.1 Create `app/schemas/confluence.py`
-  - [ ] 2.2 Define `ConfluenceSpace` model inheriting from CamelModel: `key: str`, `name: str`
-  - [ ] 2.3 Define `SpacesResponse` model: `spaces: list[ConfluenceSpace]`
-  - [ ] 2.4 Define `AccessCheckResult` model: `has_access: bool`, `current_permission: str | None`
-  - [ ] 2.5 Define `GrantAccessResult` model: `success: bool`, `message: str`
+- [x] **Task 2: Define Confluence schemas** (AC: #3, #4, #6)
+  - [x] 2.1 Create `app/schemas/confluence.py`
+  - [x] 2.2 Define `ConfluenceSpace` model inheriting from CamelModel: `key: str`, `name: str`
+  - [x] 2.3 Define `SpacesResponse` model: `spaces: list[ConfluenceSpace]`
+  - [x] 2.4 Define `AccessCheckResult` model: `has_access: bool`, `current_permission: str | None`
+  - [x] 2.5 Define `GrantAccessResult` model: `success: bool`, `message: str`
 
-- [ ] **Task 3: Implement ConfluenceClient** (AC: #1, #2)
-  - [ ] 3.1 Create `app/services/tools/confluence.py`
-  - [ ] 3.2 Define `ConfluenceClient` class inheriting from `BaseToolClient`
-  - [ ] 3.3 Implement `async def get_spaces() -> list[ConfluenceSpace]`
-  - [ ] 3.4 Implement `async def check_user_access(space_key: str, user_email: str) -> AccessCheckResult`
-  - [ ] 3.5 Implement `async def grant_access(space_key: str, user_email: str, permission: str = "view") -> GrantAccessResult`
-  - [ ] 3.6 Check `settings.use_mock_services` to route to mock behavior
+- [x] **Task 3: Implement ConfluenceClient** (AC: #1, #2)
+  - [x] 3.1 Create `app/services/tools/confluence.py`
+  - [x] 3.2 Define `ConfluenceClient` class inheriting from `BaseToolClient`
+  - [x] 3.3 Implement `async def get_spaces() -> list[ConfluenceSpace]`
+  - [x] 3.4 Implement `async def check_user_access(space_key: str, user_email: str) -> AccessCheckResult`
+  - [x] 3.5 Implement `async def grant_access(space_key: str, user_email: str, permission: str = "view") -> GrantAccessResult`
+  - [x] 3.6 Check `settings.use_mock_services` to route to mock behavior
 
-- [ ] **Task 4: Implement MockConfluenceClient behavior** (AC: #2, #3, #4, #5)
-  - [ ] 4.1 Create mock data constants in `confluence.py` or separate `_mock_data.py`
-  - [ ] 4.2 Implement `_mock_get_spaces()` returning MOCK_SPACES list
-  - [ ] 4.3 Implement `_mock_check_user_access()` with configurable scenario support
-  - [ ] 4.4 Implement `_mock_grant_access()` that logs via structlog and returns success
-  - [ ] 4.5 Add scenario configuration via class-level or injection (for test flexibility)
+- [x] **Task 4: Implement MockConfluenceClient behavior** (AC: #2, #3, #4, #5)
+  - [x] 4.1 Create mock data constants in `confluence.py` or separate `_mock_data.py`
+  - [x] 4.2 Implement `_mock_get_spaces()` returning MOCK_SPACES list
+  - [x] 4.3 Implement `_mock_check_user_access()` with configurable scenario support
+  - [x] 4.4 Implement `_mock_grant_access()` that logs via structlog and returns success
+  - [x] 4.5 Add scenario configuration via class-level or injection (for test flexibility)
 
-- [ ] **Task 5: Add config setting** (AC: #2)
-  - [ ] 5.1 Add `use_mock_services: bool = True` to `app/core/config.py` Settings if not exists
-  - [ ] 5.2 Verify it loads from environment variable `USE_MOCK_SERVICES`
+- [x] **Task 5: Add config setting** (AC: #2)
+  - [x] 5.1 Add `use_mock_services: bool = True` to `app/core/config.py` Settings if not exists
+  - [x] 5.2 Verify it loads from environment variable `USE_MOCK_SERVICES`
 
-- [ ] **Task 6: Register dependency injection** (AC: #1)
-  - [ ] 6.1 Add `get_confluence_client()` to `app/api/deps.py`
-  - [ ] 6.2 Use `@lru_cache` for singleton pattern
-  - [ ] 6.3 Inject Settings via Depends or direct import
+- [x] **Task 6: Register dependency injection** (AC: #1)
+  - [x] 6.1 Add `get_confluence_client()` to `app/api/deps.py`
+  - [x] 6.2 Use `@lru_cache` for singleton pattern
+  - [x] 6.3 Inject Settings via Depends or direct import
 
-- [ ] **Task 7: Update exports** (AC: all)
-  - [ ] 7.1 Update `app/services/__init__.py` with ConfluenceClient export
-  - [ ] 7.2 Update `app/services/tools/__init__.py` with exports
+- [x] **Task 7: Update exports** (AC: all)
+  - [x] 7.1 Update `app/services/__init__.py` with ConfluenceClient export
+  - [x] 7.2 Update `app/services/tools/__init__.py` with exports
 
-- [ ] **Task 8: Write unit tests** (AC: #3, #4, #5)
-  - [ ] 8.1 Create `tests/services/tools/__init__.py`
-  - [ ] 8.2 Create `tests/services/tools/test_confluence.py`
-  - [ ] 8.3 Test `get_spaces()` returns expected mock data
-  - [ ] 8.4 Test `check_user_access()` with pass scenario
-  - [ ] 8.5 Test `check_user_access()` with fail scenario
-  - [ ] 8.6 Test `grant_access()` returns success and logs action
-  - [ ] 8.7 Test response models serialize to camelCase
+- [x] **Task 8: Write unit tests** (AC: #3, #4, #5)
+  - [x] 8.1 Create `tests/services/tools/__init__.py`
+  - [x] 8.2 Create `tests/services/tools/test_confluence.py`
+  - [x] 8.3 Test `get_spaces()` returns expected mock data
+  - [x] 8.4 Test `check_user_access()` with pass scenario
+  - [x] 8.5 Test `check_user_access()` with fail scenario
+  - [x] 8.6 Test `grant_access()` returns success and logs action
+  - [x] 8.7 Test response models serialize to camelCase
 
-- [ ] **Task 9: Verify integration** (AC: all)
-  - [ ] 9.1 Verify deps.py integration works
-  - [ ] 9.2 Run full test suite to ensure no regressions
-  - [ ] 9.3 Verify ruff linter passes
+- [x] **Task 9: Verify integration** (AC: all)
+  - [x] 9.1 Verify deps.py integration works
+  - [x] 9.2 Run full test suite to ensure no regressions
+  - [x] 9.3 Verify ruff linter passes
 
 ---
 
@@ -543,9 +543,24 @@ claude-opus-4-5-20251101 (Amelia - Developer Agent)
 
 ### Completion Notes List
 
-- **Task 1**: Created BaseToolClient in `app/services/tools/base.py` with httpx.AsyncClient setup. Timeout defaults to `settings.api_timeout_seconds`. Tests in `tests/services/tools/test_base.py` (7 tests passing). `app/services/tools/__init__.py` already existed from prior story.
+- **Task 1**: Created BaseToolClient in `app/services/tools/base.py` with httpx.AsyncClient setup. Timeout defaults to `settings.api_timeout_seconds`. 7 tests.
+- **Task 2**: Created Confluence schemas in `app/schemas/confluence.py`: ConfluenceSpace, SpacesResponse, AccessCheckResult, GrantAccessResult. All inherit CamelModel. 8 tests.
+- **Task 3-4**: Implemented ConfluenceClient in `app/services/tools/confluence.py` with mock behavior. Methods: get_spaces(), check_user_access(), grant_access(). Uses settings.use_mock_services for mock/real routing. Configurable mock scenarios via configure_mock_access(). 16 tests.
+- **Task 5**: Verified use_mock_services already exists in config.py and loads from USE_MOCK_SERVICES env var.
+- **Task 6**: Added get_confluence_client() to deps.py with @lru_cache singleton pattern. 3 tests.
+- **Task 7**: Updated exports in app/services/__init__.py and app/services/tools/__init__.py.
+- **Task 8**: All unit tests written via red-green-refactor cycle (total: 34 new tests).
+- **Task 9**: Full test suite passes (369 tests), ruff linter passes.
 
 ### File List
 
 - app/services/tools/base.py (NEW)
+- app/services/tools/confluence.py (NEW)
+- app/services/tools/__init__.py (MODIFIED)
+- app/schemas/confluence.py (NEW)
+- app/services/__init__.py (MODIFIED)
+- app/api/deps.py (MODIFIED)
 - tests/services/tools/test_base.py (NEW)
+- tests/services/tools/test_confluence.py (NEW)
+- tests/schemas/test_confluence.py (NEW)
+- tests/api/test_deps.py (MODIFIED)
