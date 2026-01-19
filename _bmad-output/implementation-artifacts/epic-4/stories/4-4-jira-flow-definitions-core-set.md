@@ -1,6 +1,6 @@
 # Story 4.4: Jira Flow Definitions (Core Set)
 
-Status: ready-for-dev
+Status: completed
 
 ---
 
@@ -765,3 +765,50 @@ has_role can_fix (default)
 - [Source: _bmad-output/implementation-artifacts/epic-2a/stories/2a-7-confluence-space-access-flow.md]
 - [Source: _bmad-output/implementation-artifacts/epic-4/stories/4-1-mock-jira-cloud-adapter.md]
 - [Source: _bmad-output/implementation-artifacts/epic-4/stories/4-3-ai-classification-for-jira.md]
+
+---
+
+## Dev Agent Record
+
+### Agent Model Used
+
+claude-opus-4-5-20251101
+
+### Debug Log References
+
+None - implementation proceeded without errors.
+
+### Completion Notes List
+
+1. **Created jira_no_access_flow** in `app/core/flows/definitions/jira/no_access.py`
+   - 6 steps: check_jira_access, already_has_access, auto_fix, confirm_success, create_ticket, ticket_created
+   - Diagnostic action for check_jira_access
+   - Auto-fix action for provision_access
+2. **Created jira_missing_project_access_flow** in `app/core/flows/definitions/jira/missing_project_access.py`
+   - 8 steps: select_project, select_role, check_role, already_has_role, auto_fix, confirm_success, create_ticket, ticket_created
+   - Project selection via select input (options from API)
+   - Role selection via radio input (hardcoded: Admin, CPO/PO, Engineer, SM/RTE)
+   - Diagnostic action for check_project_role
+3. **Exported flows** from `app/core/flows/definitions/jira/__init__.py`
+4. **Updated flow loader** in `app/core/flows/__init__.py` to register both Jira flows
+5. **Created 20 unit tests** in `tests/core/flows/test_jira_flows.py`
+   - 8 tests for no_access flow structure
+   - 8 tests for missing_project_access flow structure
+   - 4 tests for flow loader and navigation
+6. **All 20 tests pass**
+7. **Ruff linter passes** with no errors
+
+### File List
+
+**New Files:**
+- `app/core/flows/definitions/jira/no_access.py` - No Jira access flow definition
+- `app/core/flows/definitions/jira/missing_project_access.py` - Missing project access flow
+- `tests/core/flows/test_jira_flows.py` - Jira flow tests
+
+**Modified Files:**
+- `app/core/flows/definitions/jira/__init__.py` - Export Jira flows
+- `app/core/flows/__init__.py` - Register Jira flows with load_all_flows()
+
+### Change Log
+
+- 2026-01-19: Implemented Jira flow definitions per Story 4.4
