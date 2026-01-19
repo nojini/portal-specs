@@ -1,6 +1,6 @@
 # Story 6.5: Mock KB Lookup Service
 
-Status: ready-for-dev
+Status: review
 
 ---
 
