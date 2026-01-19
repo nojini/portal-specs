@@ -54,7 +54,7 @@ development_status:
 
   # Epic 2a: Backend Vertical Slice (Confluence)
   epic-2a: in-progress
-  2a-1-bedrock-service-integration: in-progress
+  2a-1-bedrock-service-integration: review
   2a-2-issue-classification-tool-scoped: backlog
   2a-3-mock-confluence-adapter: backlog
   2a-4-confluence-options-endpoint: backlog
