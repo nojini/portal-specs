@@ -121,6 +121,6 @@ development_status:
   6-7-edge-case-handling: review
   6-8-performance-validation-20-users: review
   6-9-e2e-all-tools-verification: review
-  6-10-frontend-kb-article-display: ready-for-dev
+  6-10-frontend-kb-article-display: review
   6-11-frontend-refresh-button-for-slow-checks: backlog
   epic-6-retrospective: optional
