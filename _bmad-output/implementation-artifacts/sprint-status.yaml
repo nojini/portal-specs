@@ -107,7 +107,7 @@ development_status:
   5-5-confluence-flow-expansion: review
   5-6-ai-classification-expansion-for-confluence: review
   5-7-e2e-align-confluence-journey-verification: review
-  5-8-frontend-cascading-dropdowns-for-jira-align: in-progress
+  5-8-frontend-cascading-dropdowns-for-jira-align: review
   epic-5-retrospective: optional
 
   # Epic 6: Miro & Polish
