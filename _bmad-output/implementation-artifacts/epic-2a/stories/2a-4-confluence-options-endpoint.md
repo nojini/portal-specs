@@ -1,6 +1,6 @@
 # Story 2a.4: Confluence Options Endpoint
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -51,41 +51,41 @@ So that **I can populate dropdowns**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create options schemas** (AC: #1, #3)
-  - [ ] 1.1 Create `app/schemas/options.py` if not exists
-  - [ ] 1.2 Define `OptionItem` model: `value: str`, `label: str` inheriting CamelModel
-  - [ ] 1.3 Define `OptionsResponse` model: `options: list[OptionItem]` inheriting CamelModel
-  - [ ] 1.4 Add unit tests for schema serialization (camelCase verification)
+- [x] **Task 1: Create options schemas** (AC: #1, #3)
+  - [x] 1.1 Create `app/schemas/options.py` if not exists
+  - [x] 1.2 Define `OptionItem` model: `value: str`, `label: str` inheriting CamelModel
+  - [x] 1.3 Define `OptionsResponse` model: `options: list[OptionItem]` inheriting CamelModel
+  - [x] 1.4 Add unit tests for schema serialization (camelCase verification)
 
-- [ ] **Task 2: Create options router** (AC: #1, #4)
-  - [ ] 2.1 Create `app/api/routes/options.py`
-  - [ ] 2.2 Create `router = APIRouter(prefix="/api/options", tags=["options"])`
-  - [ ] 2.3 Implement `GET /confluence/spaces` endpoint
-  - [ ] 2.4 Use `Depends(get_confluence_client)` for client injection
-  - [ ] 2.5 Transform `ConfluenceSpace` list to `OptionsResponse`
+- [x] **Task 2: Create options router** (AC: #1, #4)
+  - [x] 2.1 Create `app/api/routes/options.py`
+  - [x] 2.2 Create `router = APIRouter(prefix="/api/options", tags=["options"])`
+  - [x] 2.3 Implement `GET /confluence/spaces` endpoint
+  - [x] 2.4 Use `Depends(get_confluence_client)` for client injection
+  - [x] 2.5 Transform `ConfluenceSpace` list to `OptionsResponse`
 
-- [ ] **Task 3: Register router in main app** (AC: #1)
-  - [ ] 3.1 Import options router in `app/main.py`
-  - [ ] 3.2 Include router: `app.include_router(options_router)`
-  - [ ] 3.3 Verify OpenAPI docs include new endpoint
+- [x] **Task 3: Register router in main app** (AC: #1)
+  - [x] 3.1 Import options router in `app/main.py`
+  - [x] 3.2 Include router: `app.include_router(options_router)`
+  - [x] 3.3 Verify OpenAPI docs include new endpoint
 
-- [ ] **Task 4: Implement error handling** (AC: #2)
-  - [ ] 4.1 Create `ToolAPIError` in `app/core/exceptions.py` if not exists
-  - [ ] 4.2 Raise `ToolAPIError` when ConfluenceClient fails
-  - [ ] 4.3 Verify global exception handler catches and returns ErrorResponse
+- [x] **Task 4: Implement error handling** (AC: #2)
+  - [x] 4.1 Create `ToolAPIError` in `app/core/exceptions.py` if not exists
+  - [x] 4.2 Raise `ToolAPIError` when ConfluenceClient fails
+  - [x] 4.3 Verify global exception handler catches and returns ErrorResponse
 
-- [ ] **Task 5: Write integration tests** (AC: #1, #2, #3)
-  - [ ] 5.1 Create `tests/api/routes/test_options.py`
-  - [ ] 5.2 Test `GET /api/options/confluence/spaces` returns 200 with options
-  - [ ] 5.3 Test response has correct camelCase format (`options`, `value`, `label`)
-  - [ ] 5.4 Test error scenario returns 500 (mock client to raise exception)
-  - [ ] 5.5 Test endpoint uses DI override correctly
+- [x] **Task 5: Write integration tests** (AC: #1, #2, #3)
+  - [x] 5.1 Create `tests/api/routes/test_options.py`
+  - [x] 5.2 Test `GET /api/options/confluence/spaces` returns 200 with options
+  - [x] 5.3 Test response has correct camelCase format (`options`, `value`, `label`)
+  - [x] 5.4 Test error scenario returns 500 (mock client to raise exception)
+  - [x] 5.5 Test endpoint uses DI override correctly
 
-- [ ] **Task 6: Verify and finalize** (AC: all)
-  - [ ] 6.1 Run full test suite - ensure no regressions
-  - [ ] 6.2 Run ruff linter - ensure passes
-  - [ ] 6.3 Test endpoint manually via curl
-  - [ ] 6.4 Verify OpenAPI schema is correct
+- [x] **Task 6: Verify and finalize** (AC: all)
+  - [x] 6.1 Run full test suite - ensure no regressions
+  - [x] 6.2 Run ruff linter - ensure passes
+  - [x] 6.3 Test endpoint manually via curl
+  - [x] 6.4 Verify OpenAPI schema is correct
 
 ---
 
@@ -423,11 +423,33 @@ After implementation, verify endpoint appears in:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- Task 1: Added `OptionsResponse` schema to `app/schemas/options.py` (OptionItem already existed). Added 4 unit tests for OptionsResponse serialization in `tests/schemas/test_options.py`.
+- Task 2: Created `app/api/routes/options.py` with `GET /confluence/spaces` endpoint using DI pattern with `Depends(get_confluence_client)`.
+- Task 3: Registered options router in `app/main.py`.
+- Task 4: Verified `ToolAPIError` already exists in `app/core/exceptions.py`. Error handling uses global exception handler pattern (no try/except in routes).
+- Task 5: Created 6 integration tests in `tests/api/routes/test_options.py` covering AC1-AC4.
+- Task 6: Full test suite passes (379 tests), ruff linter passes.
+
 ### File List
+
+**New Files:**
+- `app/api/routes/options.py` - Options endpoint router
+- `tests/api/routes/test_options.py` - Integration tests for options endpoint
+
+**Modified Files:**
+- `app/schemas/options.py` - Added OptionsResponse class
+- `app/main.py` - Added import and registration of options router
+- `tests/schemas/test_options.py` - Added OptionsResponse unit tests
+
+### Change Log
+
+- 2026-01-18: Implemented Confluence spaces options endpoint (Story 2a.4)
 
