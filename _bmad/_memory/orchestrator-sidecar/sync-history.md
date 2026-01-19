@@ -4,15 +4,16 @@
 
 | Metric | Value |
 |--------|-------|
-| Total Syncs | 21 |
+| Total Syncs | 22 |
 | Last Sync | 2026-01-19 |
-| Drift Events | 17 (resolved) |
+| Drift Events | 18 (resolved) |
 | Change Proposals | 0 |
 
 ## Timeline
 
 | Date | Action | Repos Affected | Specs Synced | Notes |
 |------|--------|----------------|--------------|-------|
+| 2026-01-19 | Distribution | frontend, backend | sprint-status, story 4.1, story 4.2 (b180553) | Story 4.1 review, Story 4.2 created |
 | 2026-01-19 | Distribution | frontend, backend | sprint-status, story 3.4, story 4.1 (0c7ae2e) | Epic 4 started, Story 4.1 created |
 | 2026-01-19 | Distribution | frontend, backend | sprint-status, story 3.3 (bbe50fd) | Story 3.3 email fallback created |
 | 2026-01-19 | Distribution | frontend, backend | sprint-status, story 3.1, story 3.2 (12c0dae) | Epic 3 folder reorganization |
@@ -47,6 +48,7 @@
 
 | Date | Repo | Spec | Expected | Actual | Resolution |
 |------|------|------|----------|--------|------------|
+| 2026-01-19 | frontend, backend | all | b180553 | 0c7ae2e | Resolved via distribution |
 | 2026-01-19 | frontend, backend | all | 0c7ae2e | bbe50fd | Resolved via distribution |
 | 2026-01-19 | frontend, backend | all | 12c0dae | bbe50fd | Resolved via distribution |
 | 2026-01-19 | frontend, backend | all | 4934bad | 12c0dae | Resolved via distribution |
