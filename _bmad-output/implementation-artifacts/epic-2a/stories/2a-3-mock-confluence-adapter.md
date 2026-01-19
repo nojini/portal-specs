@@ -61,11 +61,11 @@ So that **I can test without real API access**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create base tool client interface** (AC: #1)
-  - [ ] 1.1 Create `app/services/tools/__init__.py` if not exists
-  - [ ] 1.2 Create `app/services/tools/base.py` with `BaseToolClient` abstract class
-  - [ ] 1.3 Define common async patterns: `_make_request()`, error handling
-  - [ ] 1.4 Include httpx.AsyncClient setup with timeout from settings
+- [x] **Task 1: Create base tool client interface** (AC: #1)
+  - [x] 1.1 Create `app/services/tools/__init__.py` if not exists
+  - [x] 1.2 Create `app/services/tools/base.py` with `BaseToolClient` abstract class
+  - [x] 1.3 Define common async patterns: `_make_request()`, error handling
+  - [x] 1.4 Include httpx.AsyncClient setup with timeout from settings
 
 - [ ] **Task 2: Define Confluence schemas** (AC: #3, #4, #6)
   - [ ] 2.1 Create `app/schemas/confluence.py`
@@ -537,10 +537,15 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+claude-opus-4-5-20251101 (Amelia - Developer Agent)
 
 ### Debug Log References
 
 ### Completion Notes List
 
+- **Task 1**: Created BaseToolClient in `app/services/tools/base.py` with httpx.AsyncClient setup. Timeout defaults to `settings.api_timeout_seconds`. Tests in `tests/services/tools/test_base.py` (7 tests passing). `app/services/tools/__init__.py` already existed from prior story.
+
 ### File List
+
+- app/services/tools/base.py (NEW)
+- tests/services/tools/test_base.py (NEW)
