@@ -58,7 +58,7 @@ development_status:
   2a-2-issue-classification-tool-scoped: review
   2a-3-mock-confluence-adapter: review
   2a-4-confluence-options-endpoint: review
-  2a-5-flow-definition-template-base-classes: ready-for-dev
+  2a-5-flow-definition-template-base-classes: in-progress
   2a-6-flow-engine-core-logic: backlog
   2a-7-confluence-space-access-flow: backlog
   2a-8-mock-diagnostics-service: backlog
