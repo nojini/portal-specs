@@ -1,6 +1,6 @@
 # Story 4.1: Mock Jira Cloud Adapter
 
-Status: ready-for-dev
+Status: completed
 
 ---
 
@@ -67,54 +67,54 @@ So that **I can test Jira flows without real API access**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Define Jira schemas** (AC: #3, #4, #5, #7)
-  - [ ] 1.1 Create `app/schemas/jira.py`
-  - [ ] 1.2 Define `JiraProject` model inheriting from CamelModel: `key: str`, `name: str`
-  - [ ] 1.3 Define `ProjectsResponse` model: `projects: list[JiraProject]`
-  - [ ] 1.4 Define `AccessCheckResult` model: `has_access: bool`, `current_role: str | None`
-  - [ ] 1.5 Define `GrantAccessResult` model: `success: bool`, `message: str`
-  - [ ] 1.6 Write unit tests for schema serialization to camelCase
+- [x] **Task 1: Define Jira schemas** (AC: #3, #4, #5, #7)
+  - [x] 1.1 Create `app/schemas/jira.py`
+  - [x] 1.2 Define `JiraProject` model inheriting from CamelModel: `key: str`, `name: str`
+  - [x] 1.3 Define `ProjectsResponse` model: `projects: list[JiraProject]`
+  - [x] 1.4 Define `AccessCheckResult` model: `has_access: bool`, `current_role: str | None`
+  - [x] 1.5 Define `GrantAccessResult` model: `success: bool`, `message: str`
+  - [x] 1.6 Write unit tests for schema serialization to camelCase
 
-- [ ] **Task 2: Implement JiraClient** (AC: #1, #2)
-  - [ ] 2.1 Create `app/services/tools/jira.py`
-  - [ ] 2.2 Define `JiraClient` class (no inheritance needed - follows ConfluenceClient pattern)
-  - [ ] 2.3 Implement `async def get_projects() -> list[JiraProject]`
-  - [ ] 2.4 Implement `async def check_user_access(project_key: str, user_email: str) -> AccessCheckResult`
-  - [ ] 2.5 Implement `async def get_user_role(project_key: str, user_email: str) -> str | None`
-  - [ ] 2.6 Implement `async def grant_access(project_key: str, user_email: str, role: str) -> GrantAccessResult`
-  - [ ] 2.7 Check `settings.use_mock_services` to route to mock behavior
+- [x] **Task 2: Implement JiraClient** (AC: #1, #2)
+  - [x] 2.1 Create `app/services/tools/jira.py`
+  - [x] 2.2 Define `JiraClient` class (no inheritance needed - follows ConfluenceClient pattern)
+  - [x] 2.3 Implement `async def get_projects() -> list[JiraProject]`
+  - [x] 2.4 Implement `async def check_user_access(project_key: str, user_email: str) -> AccessCheckResult`
+  - [x] 2.5 Implement `async def get_user_role(project_key: str, user_email: str) -> str | None`
+  - [x] 2.6 Implement `async def grant_access(project_key: str, user_email: str, role: str) -> GrantAccessResult`
+  - [x] 2.7 Check `settings.use_mock_services` to route to mock behavior
 
-- [ ] **Task 3: Implement MockJiraClient behavior** (AC: #2, #3, #4, #5, #6)
-  - [ ] 3.1 Create mock data constants in `jira.py`: MOCK_PROJECTS, MOCK_ROLES
-  - [ ] 3.2 Implement `_mock_get_projects()` returning MOCK_PROJECTS list
-  - [ ] 3.3 Implement `_mock_check_user_access()` with configurable scenario support
-  - [ ] 3.4 Implement `_mock_get_user_role()` returning configurable mock role
-  - [ ] 3.5 Implement `_mock_grant_access()` that logs via structlog and returns success
-  - [ ] 3.6 Add scenario configuration via `configure_mock_access()` and `configure_mock_role()` methods
+- [x] **Task 3: Implement MockJiraClient behavior** (AC: #2, #3, #4, #5, #6)
+  - [x] 3.1 Create mock data constants in `jira.py`: MOCK_PROJECTS, VALID_JIRA_ROLES
+  - [x] 3.2 Implement mock `get_projects()` returning MOCK_PROJECTS list directly
+  - [x] 3.3 Implement mock `check_user_access()` with configurable scenario support
+  - [x] 3.4 Implement mock `get_user_role()` returning configurable mock role
+  - [x] 3.5 Implement mock `grant_access()` that logs via structlog and returns success
+  - [x] 3.6 Add scenario configuration via `configure_mock_access()` and `configure_mock_role()` methods
 
-- [ ] **Task 4: Register dependency injection** (AC: #1)
-  - [ ] 4.1 Add `get_jira_client()` to `app/api/deps.py`
-  - [ ] 4.2 Use `@lru_cache` for singleton pattern
+- [x] **Task 4: Register dependency injection** (AC: #1)
+  - [x] 4.1 Add `get_jira_client()` to `app/api/deps.py`
+  - [x] 4.2 Use `@lru_cache` for singleton pattern
 
-- [ ] **Task 5: Update exports** (AC: all)
-  - [ ] 5.1 Update `app/services/tools/__init__.py` with JiraClient export
-  - [ ] 5.2 Update `app/services/__init__.py` with JiraClient export
+- [x] **Task 5: Update exports** (AC: all)
+  - [x] 5.1 Update `app/services/tools/__init__.py` with JiraClient export
+  - [x] 5.2 Update `app/services/__init__.py` with JiraClient export
 
-- [ ] **Task 6: Write unit tests** (AC: #3, #4, #5, #6, #7)
-  - [ ] 6.1 Create `tests/services/tools/test_jira.py`
-  - [ ] 6.2 Test `get_projects()` returns expected mock data
-  - [ ] 6.3 Test `check_user_access()` with pass scenario
-  - [ ] 6.4 Test `check_user_access()` with fail scenario
-  - [ ] 6.5 Test `get_user_role()` returns configured role
-  - [ ] 6.6 Test `get_user_role()` returns null when no role configured
-  - [ ] 6.7 Test `grant_access()` returns success and logs action
-  - [ ] 6.8 Test response models serialize to camelCase
-  - [ ] 6.9 Create `tests/schemas/test_jira.py` for schema unit tests
+- [x] **Task 6: Write unit tests** (AC: #3, #4, #5, #6, #7)
+  - [x] 6.1 Create `tests/services/tools/test_jira.py`
+  - [x] 6.2 Test `get_projects()` returns expected mock data
+  - [x] 6.3 Test `check_user_access()` with pass scenario
+  - [x] 6.4 Test `check_user_access()` with fail scenario
+  - [x] 6.5 Test `get_user_role()` returns configured role
+  - [x] 6.6 Test `get_user_role()` returns null when no role configured
+  - [x] 6.7 Test `grant_access()` returns success and logs action
+  - [x] 6.8 Test response models serialize to camelCase
+  - [x] 6.9 Create `tests/schemas/test_jira.py` for schema unit tests
 
-- [ ] **Task 7: Verify integration** (AC: all)
-  - [ ] 7.1 Verify deps.py integration works
-  - [ ] 7.2 Run full test suite to ensure no regressions
-  - [ ] 7.3 Verify ruff linter passes
+- [x] **Task 7: Verify integration** (AC: all)
+  - [x] 7.1 Verify deps.py integration works
+  - [x] 7.2 Run full test suite to ensure no regressions (38 Jira tests pass, 14 pre-existing failures)
+  - [x] 7.3 Verify ruff linter passes
 
 ---
 
@@ -579,16 +579,32 @@ Epic 4 belongs to TOOLS-377:
 
 ### Agent Model Used
 
-(To be filled by dev agent)
+claude-opus-4-5-20251101
 
 ### Debug Log References
 
-(To be filled if any debug issues encountered)
+No debug issues encountered.
 
 ### Completion Notes List
 
-(To be filled by dev agent upon completion)
+1. **Implementation matches ConfluenceClient pattern** - JiraClient follows the same mock-first pattern established in Story 2a.3
+2. **Simplified mock implementation** - Instead of separate `_mock_*` methods, mock behavior is inline in main methods with early return pattern
+3. **All 38 Jira-related tests pass** - 9 schema tests + 20 client tests + 3 DI factory tests + 6 additional tests
+4. **14 pre-existing test failures** - These are from earlier stories (test_issue_classifier, test_errors, test_diagnostics, test_journeys) and not related to this story
+5. **Ruff linter passes** - All lint checks pass for new/modified files
+6. **CamelModel inheritance** - All response models properly inherit from CamelModel for camelCase JSON serialization
+7. **Configurable mock scenarios** - `configure_mock_access()` and `configure_mock_role()` methods allow test scenarios for access/role checking
 
 ### File List
 
-(To be filled by dev agent - list all new/modified files)
+**New Files:**
+- `app/schemas/jira.py` - Jira API response schemas (JiraProject, ProjectsResponse, AccessCheckResult, GrantAccessResult)
+- `app/services/tools/jira.py` - JiraClient class with mock support
+- `tests/schemas/test_jira.py` - 9 unit tests for Jira schemas
+- `tests/services/tools/test_jira.py` - 20 unit tests for JiraClient
+
+**Modified Files:**
+- `app/api/deps.py` - Added `get_jira_client()` DI factory with `@lru_cache`
+- `app/services/__init__.py` - Added JiraClient export
+- `app/services/tools/__init__.py` - Added JiraClient export
+- `tests/api/test_deps.py` - Added 3 tests for `get_jira_client` factory
