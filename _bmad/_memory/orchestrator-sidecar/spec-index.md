@@ -22,6 +22,8 @@
 | 1-4 | structlog Logging | epic-1/stories/1-4-structlog-logging-setup.md | review | backend |
 | 1-5 | Health Endpoint | epic-1/stories/1-5-health-endpoint.md | review | backend |
 | 1-6 | Session Start Endpoint | epic-1/stories/1-6-session-start-endpoint-tool-first.md | ready-for-dev | backend |
+| 1-7 | Session Respond Endpoint | epic-1/stories/1-7-session-respond-endpoint.md | review | backend |
+| 1-8 | Session Restore Endpoint | epic-1/stories/1-8-session-restore-endpoint.md | ready-for-dev | backend |
 
 ## Sprint Status
 
@@ -74,20 +76,21 @@ gto-agile-tooling-portal-specs/
 │   │           ├── 1-3-*.md (review)
 │   │           ├── 1-4-*.md (review)
 │   │           ├── 1-5-*.md (review)
-│   │           └── 1-6-*.md (ready-for-dev)
+│   │           ├── 1-6-*.md (ready-for-dev)
+│   │           ├── 1-7-*.md (review)
+│   │           └── 1-8-*.md (ready-for-dev)
 │   │
 │   └── project-context.md     (COMPLETE)
 │
 ├── frontend (consumes: PRD, UI/UX, API, frontend-stories)
-│   └── [SYNCED] 05dd998
+│   └── [SYNCED] 057d2c5
 │
 └── backend (consumes: PRD, Arch, API, data-models, backend-stories)
-    └── [SYNCED] 05dd998
+    └── [SYNCED] 057d2c5
 ```
 
 ## Next Implementation Steps
 
-1. **Story 1.4** — structlog logging (in review)
-2. **Story 1.5** — Health endpoint (in review)
-3. **Story 1.6** — Session Start endpoint (ready-for-dev)
-4. **Stories 1.7-1.8** — Remaining session endpoints (backlog)
+1. **Stories 1.3-1.5, 1.7** — In review (error handling, logging, health, respond endpoints)
+2. **Story 1.6** — Session Start endpoint (ready-for-dev)
+3. **Story 1.8** — Session Restore endpoint (ready-for-dev)
