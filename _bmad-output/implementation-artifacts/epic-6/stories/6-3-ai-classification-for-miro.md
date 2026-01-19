@@ -1,6 +1,6 @@
 # Story 6.3: AI Classification for Miro
 
-Status: ready-for-dev
+Status: review
 
 ---
 
