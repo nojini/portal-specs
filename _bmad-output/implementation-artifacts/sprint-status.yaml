@@ -117,7 +117,7 @@ development_status:
   6-3-ai-classification-for-miro: review
   6-4-miro-flow-definitions: review
   6-5-mock-kb-lookup-service: review
-  6-6-kb-integration-in-flows: backlog
+  6-6-kb-integration-in-flows: ready-for-dev
   6-7-edge-case-handling: backlog
   6-8-performance-validation-20-users: backlog
   6-9-e2e-all-tools-verification: backlog
