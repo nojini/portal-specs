@@ -75,7 +75,7 @@ development_status:
   2b-3-tool-selection-integration: review
   2b-4-dynamic-input-rendering: review
   2b-5-results-panel-with-live-status: review
-  2b-6-input-validation-10-char-minimum: in-progress
+  2b-6-input-validation-10-char-minimum: review
   2b-7-e2e-browser-journey-verification: backlog
   epic-2b-retrospective: optional
 
