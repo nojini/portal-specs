@@ -1,6 +1,6 @@
 # Story 4.7: E2E Jira Journey Verification
 
-Status: ready-for-dev
+Status: review
 
 ---
 
