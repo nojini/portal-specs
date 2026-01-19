@@ -48,7 +48,7 @@ development_status:
   1-4-structlog-logging-setup: review
   1-5-health-endpoint: review
   1-6-session-start-endpoint-tool-first: review
-  1-7-session-respond-endpoint: ready-for-dev
+  1-7-session-respond-endpoint: in-progress
   1-8-session-restore-endpoint: backlog
   epic-1-retrospective: optional
 
