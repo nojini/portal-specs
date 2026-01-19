@@ -4,15 +4,16 @@
 
 | Metric | Value |
 |--------|-------|
-| Total Syncs | 13 |
+| Total Syncs | 14 |
 | Last Sync | 2026-01-18 |
-| Drift Events | 10 (resolved) |
+| Drift Events | 11 (resolved) |
 | Change Proposals | 0 |
 
 ## Timeline
 
 | Date | Action | Repos Affected | Specs Synced | Notes |
 |------|--------|----------------|--------------|-------|
+| 2026-01-18 | Distribution | frontend, backend | sprint-status, story 2a.1, story 2a.2 (0296197) | Story 2a.1 to review, Story 2a.2 created |
 | 2026-01-18 | Distribution | frontend, backend | sprint-status, story 1.8, story 2a.1 (46994ae) | Story 1.8 to review, Story 2a.1 created |
 | 2026-01-18 | Distribution | frontend, backend | sprint-status, story 1.7/1.8 (057d2c5) | Story 1.7 to review, Story 1.8 created |
 | 2026-01-18 | Distribution | frontend, backend | sprint-status, story 1.7 (05dd998) | Story 1.7 created, Epic 1 reorganized |
@@ -39,6 +40,7 @@
 
 | Date | Repo | Spec | Expected | Actual | Resolution |
 |------|------|------|----------|--------|------------|
+| 2026-01-18 | frontend, backend | all | 0296197 | 46994ae | Resolved via distribution |
 | 2026-01-18 | frontend, backend | all | 46994ae | 057d2c5 | Resolved via distribution |
 | 2026-01-18 | frontend, backend | all | 057d2c5 | 05dd998 | Resolved via distribution |
 | 2026-01-18 | frontend, backend | all | ae373cf | 05dd998 | Resolved via distribution |

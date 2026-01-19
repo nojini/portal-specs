@@ -24,7 +24,8 @@
 | 1-6 | Session Start Endpoint | epic-1/stories/1-6-session-start-endpoint-tool-first.md | ready-for-dev | backend |
 | 1-7 | Session Respond Endpoint | epic-1/stories/1-7-session-respond-endpoint.md | review | backend |
 | 1-8 | Session Restore Endpoint | epic-1/stories/1-8-session-restore-endpoint.md | review | backend |
-| 2a-1 | Bedrock Service Integration | epic-2a/stories/2a-1-bedrock-service-integration.md | ready-for-dev | backend |
+| 2a-1 | Bedrock Service Integration | epic-2a/stories/2a-1-bedrock-service-integration.md | review | backend |
+| 2a-2 | Issue Classification Tool | epic-2a/stories/2a-2-issue-classification-tool-scoped.md | ready-for-dev | backend |
 
 ## Sprint Status
 
@@ -83,19 +84,20 @@ gto-agile-tooling-portal-specs/
 │   │
 │   └── epic-2a/
 │       └── stories/
-│           └── 2a-1-*.md (ready-for-dev)
+│           ├── 2a-1-*.md (review)
+│           └── 2a-2-*.md (ready-for-dev)
 │   │
 │   └── project-context.md     (COMPLETE)
 │
 ├── frontend (consumes: PRD, UI/UX, API, frontend-stories)
-│   └── [SYNCED] 46994ae
+│   └── [SYNCED] 0296197
 │
 └── backend (consumes: PRD, Arch, API, data-models, backend-stories)
-    └── [SYNCED] 46994ae
+    └── [SYNCED] 0296197
 ```
 
 ## Next Implementation Steps
 
-1. **Stories 1.3-1.5, 1.7, 1.8** — In review (error handling, logging, health, respond/restore endpoints)
+1. **Stories 1.3-1.5, 1.7, 1.8, 2a.1** — In review (error handling, logging, health, respond/restore endpoints, Bedrock integration)
 2. **Story 1.6** — Session Start endpoint (ready-for-dev)
-3. **Story 2a.1** — Bedrock Service Integration (ready-for-dev)
+3. **Story 2a.2** — Issue Classification Tool (ready-for-dev)
