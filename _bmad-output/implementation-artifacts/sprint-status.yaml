@@ -106,7 +106,7 @@ development_status:
   5-4-jira-align-flow-definitions: review
   5-5-confluence-flow-expansion: review
   5-6-ai-classification-expansion-for-confluence: review
-  5-7-e2e-align-confluence-journey-verification: ready-for-dev
+  5-7-e2e-align-confluence-journey-verification: review
   5-8-frontend-cascading-dropdowns-for-jira-align: backlog
   epic-5-retrospective: optional
 
