@@ -26,7 +26,8 @@
 | 1-8 | Session Restore Endpoint | epic-1/stories/1-8-session-restore-endpoint.md | review | backend |
 | 2a-1 | Bedrock Service Integration | epic-2a/stories/2a-1-bedrock-service-integration.md | review | backend |
 | 2a-2 | Issue Classification Tool | epic-2a/stories/2a-2-issue-classification-tool-scoped.md | review | backend |
-| 2a-3 | Mock Confluence Adapter | epic-2a/stories/2a-3-mock-confluence-adapter.md | ready-for-dev | backend |
+| 2a-3 | Mock Confluence Adapter | epic-2a/stories/2a-3-mock-confluence-adapter.md | review | backend |
+| 2a-4 | Confluence Options Endpoint | epic-2a/stories/2a-4-confluence-options-endpoint.md | ready-for-dev | backend |
 
 ## Sprint Status
 
@@ -87,19 +88,20 @@ gto-agile-tooling-portal-specs/
 │       └── stories/
 │           ├── 2a-1-*.md (review)
 │           ├── 2a-2-*.md (review)
-│           └── 2a-3-*.md (ready-for-dev)
+│           ├── 2a-3-*.md (review)
+│           └── 2a-4-*.md (ready-for-dev)
 │   │
 │   └── project-context.md     (COMPLETE)
 │
 ├── frontend (consumes: PRD, UI/UX, API, frontend-stories)
-│   └── [SYNCED] d960607
+│   └── [SYNCED] 14c6001
 │
 └── backend (consumes: PRD, Arch, API, data-models, backend-stories)
-    └── [SYNCED] d960607
+    └── [SYNCED] 14c6001
 ```
 
 ## Next Implementation Steps
 
-1. **Stories 1.3-1.5, 1.7, 1.8, 2a.1, 2a.2** — In review (error handling, logging, health, respond/restore endpoints, Bedrock integration, Issue Classification Tool)
+1. **Stories 1.3-1.5, 1.7, 1.8, 2a.1, 2a.2, 2a.3** — In review (error handling, logging, health, respond/restore endpoints, Bedrock integration, Issue Classification Tool, Mock Confluence Adapter)
 2. **Story 1.6** — Session Start endpoint (ready-for-dev)
-3. **Story 2a.3** — Mock Confluence Adapter (ready-for-dev)
+3. **Story 2a.4** — Confluence Options Endpoint (ready-for-dev)
