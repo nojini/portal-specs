@@ -1,6 +1,6 @@
 # Story 2a.6: Flow Engine Core Logic
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -75,67 +75,67 @@ So that **sessions progress through flows**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create FlowEngine class** (AC: #1, #7)
-  - [ ] 1.1 Create `app/core/flow_engine.py`
-  - [ ] 1.2 Define FlowEngine class with `__init__` that accepts flow registry
-  - [ ] 1.3 Add type hints using Python 3.12 syntax
-  - [ ] 1.4 Keep class stateless (flows loaded at init time)
+- [x] **Task 1: Create FlowEngine class** (AC: #1, #7)
+  - [x] 1.1 Create `app/core/flow_engine.py`
+  - [x] 1.2 Define FlowEngine class with `__init__` that accepts flow registry
+  - [x] 1.3 Add type hints using Python 3.12 syntax
+  - [x] 1.4 Keep class stateless (flows loaded at init time)
 
-- [ ] **Task 2: Implement flow registry** (AC: #2)
-  - [ ] 2.1 Create private `_flows: dict[tuple[str, str], FlowDefinition]` registry
-  - [ ] 2.2 Key format: `(tool, issue_type)` tuple
-  - [ ] 2.3 Implement `register_flow(flow: FlowDefinition)` method
-  - [ ] 2.4 Implement `get_flow(tool: str, issue_type: str) -> FlowDefinition`
-  - [ ] 2.5 Raise `FlowNotFoundError` if flow not found
+- [x] **Task 2: Implement flow registry** (AC: #2)
+  - [x] 2.1 Create private `_flows: dict[tuple[str, str], FlowDefinition]` registry
+  - [x] 2.2 Key format: `(tool, issue_type)` tuple
+  - [x] 2.3 Implement `register_flow(flow: FlowDefinition)` method
+  - [x] 2.4 Implement `get_flow(tool: str, issue_type: str) -> FlowDefinition`
+  - [x] 2.5 Raise `FlowNotFoundError` if flow not found
 
-- [ ] **Task 3: Implement get_next_step** (AC: #3, #5, #6)
-  - [ ] 3.1 Method signature: `get_next_step(flow: FlowDefinition, current_step_id: str, collected_answers: dict[str, Any]) -> Step | None`
-  - [ ] 3.2 Find current step in flow.steps by id
-  - [ ] 3.3 If current step has conditions, evaluate them in order
-  - [ ] 3.4 Return step matching first true condition
-  - [ ] 3.5 If no condition matches, use default next_step
-  - [ ] 3.6 Return None if no next step (flow complete)
+- [x] **Task 3: Implement get_next_step** (AC: #3, #5, #6)
+  - [x] 3.1 Method signature: `get_next_step(flow: FlowDefinition, current_step_id: str, collected_answers: dict[str, Any]) -> Step | None`
+  - [x] 3.2 Find current step in flow.steps by id
+  - [x] 3.3 If current step has conditions, evaluate them in order
+  - [x] 3.4 Return step matching first true condition
+  - [x] 3.5 If no condition matches, use default next_step
+  - [x] 3.6 Return None if no next step (flow complete)
 
-- [ ] **Task 4: Implement condition evaluation** (AC: #6)
-  - [ ] 4.1 Create private `_evaluate_condition(condition: Condition, answers: dict) -> bool`
-  - [ ] 4.2 Implement `equals` operator: `answers.get(field) == value`
-  - [ ] 4.3 Implement `not_equals` operator: `answers.get(field) != value`
-  - [ ] 4.4 Implement `contains` operator: `value in str(answers.get(field, ""))`
-  - [ ] 4.5 Implement `exists` operator: `field in answers`
-  - [ ] 4.6 Handle None/missing values gracefully
+- [x] **Task 4: Implement condition evaluation** (AC: #6)
+  - [x] 4.1 Create private `_evaluate_condition(condition: Condition, answers: dict) -> bool`
+  - [x] 4.2 Implement `equals` operator: `answers.get(field) == value`
+  - [x] 4.3 Implement `not_equals` operator: `answers.get(field) != value`
+  - [x] 4.4 Implement `contains` operator: `value in str(answers.get(field, ""))`
+  - [x] 4.5 Implement `exists` operator: `field in answers`
+  - [x] 4.6 Handle None/missing values gracefully
 
-- [ ] **Task 5: Implement execute_action stub** (AC: #4)
-  - [ ] 5.1 Method signature: `async execute_action(action: ActionSpec, context: dict[str, Any]) -> dict[str, Any]`
-  - [ ] 5.2 For MVP: return stub result with action type and service
-  - [ ] 5.3 Add TODO comment for future service dispatch implementation
-  - [ ] 5.4 Log action execution via structlog
+- [x] **Task 5: Implement execute_action stub** (AC: #4)
+  - [x] 5.1 Method signature: `async execute_action(action: ActionSpec, context: dict[str, Any]) -> dict[str, Any]`
+  - [x] 5.2 For MVP: return stub result with action type and service
+  - [x] 5.3 Add TODO comment for future service dispatch implementation
+  - [x] 5.4 Log action execution via structlog
 
-- [ ] **Task 6: Create custom exceptions** (AC: #2)
-  - [ ] 6.1 Add `FlowNotFoundError` to `app/core/exceptions.py`
-  - [ ] 6.2 Add `StepNotFoundError` to `app/core/exceptions.py`
-  - [ ] 6.3 Both should inherit from `AppError`
+- [x] **Task 6: Create custom exceptions** (AC: #2)
+  - [x] 6.1 Add `FlowNotFoundError` to `app/core/exceptions.py`
+  - [x] 6.2 Add `StepNotFoundError` to `app/core/exceptions.py`
+  - [x] 6.3 Both should inherit from `AppError`
 
-- [ ] **Task 7: Register FlowEngine in deps.py** (AC: #7)
-  - [ ] 7.1 Add `get_flow_engine()` factory function in `app/api/deps.py`
-  - [ ] 7.2 Use `@lru_cache` decorator
-  - [ ] 7.3 Return FlowEngine instance with empty registry (flows loaded separately)
+- [x] **Task 7: Register FlowEngine in deps.py** (AC: #7)
+  - [x] 7.1 Add `get_flow_engine()` factory function in `app/api/deps.py`
+  - [x] 7.2 Use `@lru_cache` decorator
+  - [x] 7.3 Return FlowEngine instance with empty registry (flows loaded separately)
 
-- [ ] **Task 8: Write unit tests** (AC: #1-#7)
-  - [ ] 8.1 Create `tests/core/test_flow_engine.py`
-  - [ ] 8.2 Test `register_flow` and `get_flow` methods
-  - [ ] 8.3 Test `get_next_step` with simple linear flow
-  - [ ] 8.4 Test `get_next_step` with branching conditions
-  - [ ] 8.5 Test all condition operators (equals, not_equals, contains, exists)
-  - [ ] 8.6 Test flow completion detection (returns None)
-  - [ ] 8.7 Test `FlowNotFoundError` when flow doesn't exist
-  - [ ] 8.8 Test `StepNotFoundError` when step doesn't exist
-  - [ ] 8.9 Test `execute_action` returns stub result
+- [x] **Task 8: Write unit tests** (AC: #1-#7)
+  - [x] 8.1 Create `tests/core/test_flow_engine.py`
+  - [x] 8.2 Test `register_flow` and `get_flow` methods
+  - [x] 8.3 Test `get_next_step` with simple linear flow
+  - [x] 8.4 Test `get_next_step` with branching conditions
+  - [x] 8.5 Test all condition operators (equals, not_equals, contains, exists)
+  - [x] 8.6 Test flow completion detection (returns None)
+  - [x] 8.7 Test `FlowNotFoundError` when flow doesn't exist
+  - [x] 8.8 Test `StepNotFoundError` when step doesn't exist
+  - [x] 8.9 Test `execute_action` returns stub result
 
-- [ ] **Task 9: Verify and finalize** (AC: all)
-  - [ ] 9.1 Run full test suite - ensure no regressions
-  - [ ] 9.2 Run ruff linter - ensure passes
-  - [ ] 9.3 Verify FlowEngine exports from core package
-  - [ ] 9.4 Verify exceptions export from exceptions module
+- [x] **Task 9: Verify and finalize** (AC: all)
+  - [x] 9.1 Run full test suite - ensure no regressions
+  - [x] 9.2 Run ruff linter - ensure passes
+  - [x] 9.3 Verify FlowEngine exports from core package
+  - [x] 9.4 Verify exceptions export from exceptions module
 
 ---
 
@@ -848,11 +848,31 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+None - clean implementation.
+
 ### Completion Notes List
 
+- Created `app/core/flow_engine.py` with FlowEngine class implementing all required methods
+- Added `FlowNotFoundError` and `StepNotFoundError` exceptions to `app/core/exceptions.py`
+- Registered `get_flow_engine()` factory in `app/api/deps.py` with `@lru_cache`
+- FlowEngine uses tuple (tool, issue_type) as registry key for fast lookups
+- Step index built on flow registration for O(1) step lookups
+- Condition evaluation supports all 4 operators: equals, not_equals, contains, exists
+- execute_action returns MVP stub result (TODO for Story 2a.11)
+- Uses structlog for logging flow registration, condition matches, and flow completion
+- 18 unit tests covering all acceptance criteria
+- All 413 tests pass (18 new + 395 existing)
+- Ruff linter passes (fixed unused import in test_flow.py)
+
 ### File List
+
+- `app/core/flow_engine.py` (NEW)
+- `app/core/exceptions.py` (MODIFIED - added FlowNotFoundError, StepNotFoundError)
+- `app/api/deps.py` (MODIFIED - added get_flow_engine)
+- `tests/core/test_flow_engine.py` (NEW)
+- `tests/schemas/test_flow.py` (MODIFIED - removed unused pytest import)
 
