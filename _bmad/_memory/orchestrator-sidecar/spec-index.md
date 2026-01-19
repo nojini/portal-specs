@@ -94,10 +94,10 @@ gto-agile-tooling-portal-specs/
 │   └── project-context.md     (COMPLETE)
 │
 ├── frontend (consumes: PRD, UI/UX, API, frontend-stories)
-│   └── [SYNCED] 5b1b8fb
+│   └── [SYNCED] ad404b5
 │
 └── backend (consumes: PRD, Arch, API, data-models, backend-stories)
-    └── [SYNCED] 5b1b8fb
+    └── [SYNCED] ad404b5
 ```
 
 ## Next Implementation Steps

@@ -13,8 +13,8 @@
 
 | Name | Path | Type | Consumes | Last Sync | Status |
 |------|------|------|----------|-----------|--------|
-| frontend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-frontend | frontend | PRD, UI/UX, API-contracts, frontend-stories | 2026-01-18 | synced (5b1b8fb) |
-| backend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-backend | backend | PRD, Architecture, API-contracts, data-models, backend-stories | 2026-01-18 | synced (5b1b8fb) |
+| frontend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-frontend | frontend | PRD, UI/UX, API-contracts, frontend-stories | 2026-01-18 | synced (ad404b5) |
+| backend | /home/nkemo/projects/gto-agile-tooling-portal/gto-agile-tooling-portal-backend | backend | PRD, Architecture, API-contracts, data-models, backend-stories | 2026-01-18 | synced (ad404b5) |
 
 ## Remote URLs
 
