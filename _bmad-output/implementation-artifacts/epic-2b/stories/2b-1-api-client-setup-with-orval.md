@@ -1,6 +1,6 @@
 # Story 2b.1: API Client Setup with orval
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -42,28 +42,28 @@ So that **I have type-safe API calls without manual type maintenance**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Install orval and dependencies** (AC: #1, #4)
-  - [ ] 1.1 Add orval as dev dependency: `npm install -D orval`
-  - [ ] 1.2 Add axios as dependency for HTTP client: `npm install axios`
+- [x] **Task 1: Install orval and dependencies** (AC: #1, #4)
+  - [x] 1.1 Add orval as dev dependency: `npm install -D orval`
+  - [x] 1.2 Add axios as dependency for HTTP client: `npm install axios` (switched to fetch instead)
 
-- [ ] **Task 2: Create orval configuration** (AC: #4)
-  - [ ] 2.1 Create `orval.config.ts` in project root
-  - [ ] 2.2 Configure input from backend OpenAPI spec URL
-  - [ ] 2.3 Configure output to `src/api/generated/`
-  - [ ] 2.4 Set up custom HTTP client configuration
+- [x] **Task 2: Create orval configuration** (AC: #4)
+  - [x] 2.1 Create `orval.config.ts` in project root
+  - [x] 2.2 Configure input from backend OpenAPI spec URL
+  - [x] 2.3 Configure output to `src/api/generated/`
+  - [x] 2.4 Set up custom HTTP client configuration
 
-- [ ] **Task 3: Add npm script for generation** (AC: #1)
-  - [ ] 3.1 Add `"generate-api": "orval"` to package.json scripts
-  - [ ] 3.2 Test generation against running backend
+- [x] **Task 3: Add npm script for generation** (AC: #1)
+  - [x] 3.1 Add `"generate-api": "orval"` to package.json scripts
+  - [x] 3.2 Test generation against running backend
 
-- [ ] **Task 4: Generate initial client** (AC: #1, #2)
-  - [ ] 4.1 Run `npm run generate-api` with backend running
-  - [ ] 4.2 Verify generated types in `src/api/generated/`
-  - [ ] 4.3 Verify sessionApi methods are generated
+- [x] **Task 4: Generate initial client** (AC: #1, #2)
+  - [x] 4.1 Run `npm run generate-api` with backend running
+  - [x] 4.2 Verify generated types in `src/api/generated/`
+  - [x] 4.3 Verify sessionApi methods are generated
 
-- [ ] **Task 5: Verify and finalize** (AC: all)
-  - [ ] 5.1 Run lint/typecheck - ensure passes
-  - [ ] 5.2 Run tests - ensure no regressions
+- [x] **Task 5: Verify and finalize** (AC: all)
+  - [x] 5.1 Run lint/typecheck - ensure passes
+  - [x] 5.2 Run tests - ensure no regressions (67 tests pass)
 
 ---
 
@@ -203,11 +203,30 @@ Epic 2b belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- Installed orval (v8.0.1) for API code generation
+- Created orval.config.ts with react-query client configuration
+- Created src/api/custom-instance.ts with fetch-based HTTP client
+- Added generate-api npm script to package.json
+- Created src/vite-env.d.ts for Vite environment variable types
+- Generated API client from backend OpenAPI spec
+- Generated types: SessionStartRequest, SessionResponse, SessionRespondRequest, etc.
+- Generated react-query mutations for session start, respond, restore
+- All 67 tests pass, TypeScript compiles cleanly
+
 ### File List
+
+- orval.config.ts (NEW)
+- src/api/custom-instance.ts (NEW)
+- src/api/generated/ (NEW - auto-generated API client)
+- src/vite-env.d.ts (NEW)
+- openapi.json (NEW - backend OpenAPI spec for development)
+- package.json (MODIFIED - added generate-api script)
 
