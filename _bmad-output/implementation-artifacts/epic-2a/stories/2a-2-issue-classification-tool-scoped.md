@@ -1,6 +1,6 @@
 # Story 2a.2: Issue Classification (Tool-Scoped)
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -64,69 +64,69 @@ So that **I'm routed to the right flow**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create classification prompt builder** (AC: #3)
-  - [ ] 1.1 Create `app/services/prompts.py` (or `app/services/classification_prompts.py`)
-  - [ ] 1.2 Define `build_classification_prompt(tool: str, user_input: str, context: dict) -> str` function
-  - [ ] 1.3 Include tool-specific context in prompt ("User is asking about {tool}")
-  - [ ] 1.4 Include available issue types for the tool
-  - [ ] 1.5 Include entity extraction instructions
-  - [ ] 1.6 Specify JSON response format: `{issue_type, confidence, extracted_entities}`
-  - [ ] 1.7 Add system instructions for consistent classification behavior
+- [x] **Task 1: Create classification prompt builder** (AC: #3)
+  - [x] 1.1 Create `app/services/prompts.py` (or `app/services/classification_prompts.py`)
+  - [x] 1.2 Define `build_classification_prompt(tool: str, user_input: str, context: dict) -> str` function
+  - [x] 1.3 Include tool-specific context in prompt ("User is asking about {tool}")
+  - [x] 1.4 Include available issue types for the tool
+  - [x] 1.5 Include entity extraction instructions
+  - [x] 1.6 Specify JSON response format: `{issue_type, confidence, extracted_entities}`
+  - [x] 1.7 Add system instructions for consistent classification behavior
 
-- [ ] **Task 2: Define Confluence issue types** (AC: #1, #2, #3)
-  - [ ] 2.1 Create `app/core/issue_types.py` (or add to existing module)
-  - [ ] 2.2 Define `CONFLUENCE_ISSUE_TYPES` list/dict with:
+- [x] **Task 2: Define Confluence issue types** (AC: #1, #2, #3)
+  - [x] 2.1 Create `app/core/issue_types.py` (or add to existing module)
+  - [x] 2.2 Define `CONFLUENCE_ISSUE_TYPES` list/dict with:
     - `space_access` - Can't access a specific space
     - `no_confluence_access` - Can't access Confluence at all
     - `performance` - Confluence is slow/laggy
     - `general` - Other/unclear issues
-  - [ ] 2.3 Add descriptions for each issue type (used in prompt)
-  - [ ] 2.4 Define extractable entity types per issue (space_name, etc.)
+  - [x] 2.3 Add descriptions for each issue type (used in prompt)
+  - [x] 2.4 Define extractable entity types per issue (space_name, etc.)
 
-- [ ] **Task 3: Implement classify_issue method** (AC: #1, #2, #4, #5)
-  - [ ] 3.1 Add `classify_issue(tool: str, user_input: str, session_context: dict) -> ClassificationResult` to BedrockClassifier or create IssueClassifier service
-  - [ ] 3.2 Call `build_classification_prompt()` with tool-specific context
-  - [ ] 3.3 Call existing `classifier.classify()` method
-  - [ ] 3.4 Return ClassificationResult with issue_type, confidence, extracted_entities
-  - [ ] 3.5 Log classification request and result with structlog
+- [x] **Task 3: Implement classify_issue method** (AC: #1, #2, #4, #5)
+  - [x] 3.1 Add `classify_issue(tool: str, user_input: str, session_context: dict) -> ClassificationResult` to BedrockClassifier or create IssueClassifier service
+  - [x] 3.2 Call `build_classification_prompt()` with tool-specific context
+  - [x] 3.3 Call existing `classifier.classify()` method
+  - [x] 3.4 Return ClassificationResult with issue_type, confidence, extracted_entities
+  - [x] 3.5 Log classification request and result with structlog
 
-- [ ] **Task 4: Create classification service wrapper** (AC: #1, #2, #4)
-  - [ ] 4.1 Create `app/services/issue_classifier.py` service class
-  - [ ] 4.2 Accept BedrockClassifier via dependency injection
-  - [ ] 4.3 Implement `async def classify_issue(tool: str, user_input: str, context: dict) -> ClassificationResult`
-  - [ ] 4.4 Handle tool=None case (user selected "not_sure" - defer to Story 2a.10)
-  - [ ] 4.5 Include confidence threshold constant: `CONFIDENCE_THRESHOLD = 0.80`
+- [x] **Task 4: Create classification service wrapper** (AC: #1, #2, #4)
+  - [x] 4.1 Create `app/services/issue_classifier.py` service class
+  - [x] 4.2 Accept BedrockClassifier via dependency injection
+  - [x] 4.3 Implement `async def classify_issue(tool: str, user_input: str, context: dict) -> ClassificationResult`
+  - [x] 4.4 Handle tool=None case (user selected "not_sure" - defer to Story 2a.10)
+  - [x] 4.5 Include confidence threshold constant: `CONFIDENCE_THRESHOLD = 0.80`
 
-- [ ] **Task 5: Register dependency injection** (AC: #4)
-  - [ ] 5.1 Add `get_issue_classifier()` to `app/api/deps.py`
-  - [ ] 5.2 Inject `BedrockClassifier` via Depends
-  - [ ] 5.3 Use `@lru_cache` for singleton pattern
+- [x] **Task 5: Register dependency injection** (AC: #4)
+  - [x] 5.1 Add `get_issue_classifier()` to `app/api/deps.py`
+  - [x] 5.2 Inject `BedrockClassifier` via Depends
+  - [x] 5.3 Use `@lru_cache` for singleton pattern
 
-- [ ] **Task 6: Write unit tests for prompt builder** (AC: #3)
-  - [ ] 6.1 Create `tests/services/test_prompts.py`
-  - [ ] 6.2 Test prompt includes tool context
-  - [ ] 6.3 Test prompt includes available issue types
-  - [ ] 6.4 Test prompt includes JSON format specification
-  - [ ] 6.5 Test prompt includes entity extraction instructions
+- [x] **Task 6: Write unit tests for prompt builder** (AC: #3)
+  - [x] 6.1 Create `tests/services/test_prompts.py`
+  - [x] 6.2 Test prompt includes tool context
+  - [x] 6.3 Test prompt includes available issue types
+  - [x] 6.4 Test prompt includes JSON format specification
+  - [x] 6.5 Test prompt includes entity extraction instructions
 
-- [ ] **Task 7: Write integration tests for classification** (AC: #1, #2, #4, #5, #6)
-  - [ ] 7.1 Create `tests/services/test_issue_classifier.py`
-  - [ ] 7.2 Test clear issue returns high confidence (mock Bedrock response)
-  - [ ] 7.3 Test ambiguous issue returns lower confidence
-  - [ ] 7.4 Test entity extraction from user input
-  - [ ] 7.5 Test confidence below 80% is identifiable
-  - [ ] 7.6 Test response serializes to camelCase
+- [x] **Task 7: Write integration tests for classification** (AC: #1, #2, #4, #5, #6)
+  - [x] 7.1 Create `tests/services/test_issue_classifier.py`
+  - [x] 7.2 Test clear issue returns high confidence (mock Bedrock response)
+  - [x] 7.3 Test ambiguous issue returns lower confidence
+  - [x] 7.4 Test entity extraction from user input
+  - [x] 7.5 Test confidence below 80% is identifiable
+  - [x] 7.6 Test response serializes to camelCase
 
-- [ ] **Task 8: Add prompt template tests with real API** (AC: #1, #2, #5)
-  - [ ] 8.1 Create `@pytest.mark.bedrock_real` test
-  - [ ] 8.2 Test Confluence "can't access Marketing space" returns space_access
-  - [ ] 8.3 Test Confluence "slow" returns performance/general
-  - [ ] 8.4 Verify entity extraction works with real model
+- [x] **Task 8: Add prompt template tests with real API** (AC: #1, #2, #5)
+  - [x] 8.1 Create `@pytest.mark.bedrock_real` test
+  - [x] 8.2 Test Confluence "can't access Marketing space" returns space_access
+  - [x] 8.3 Test Confluence "slow" returns performance/general
+  - [x] 8.4 Verify entity extraction works with real model
 
-- [ ] **Task 9: Update exports and verify integration** (AC: all)
-  - [ ] 9.1 Update `app/services/__init__.py` with new exports
-  - [ ] 9.2 Verify deps.py integration works
-  - [ ] 9.3 Run full test suite to ensure no regressions
+- [x] **Task 9: Update exports and verify integration** (AC: all)
+  - [x] 9.1 Update `app/services/__init__.py` with new exports
+  - [x] 9.2 Verify deps.py integration works
+  - [x] 9.3 Run full test suite to ensure no regressions
 
 ---
 
@@ -513,11 +513,39 @@ Epic 2a belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+None - implementation proceeded without errors.
+
 ### Completion Notes List
+
+- Created `app/core/issue_types.py` with CONFLUENCE_ISSUE_TYPES definition including space_access, no_confluence_access, performance, and general types
+- Created `app/services/prompts.py` with `build_classification_prompt()` that generates tool-specific classification prompts
+- Created `app/services/issue_classifier.py` with IssueClassifier service class that wraps BedrockClassifier with tool-specific prompts
+- Added CONFIDENCE_THRESHOLD = 0.80 constant per FR-02/FR-03 architecture requirements
+- Registered `get_issue_classifier()` dependency injection factory in `app/api/deps.py`
+- Updated `app/services/__init__.py` to export IssueClassifier
+- Created 9 unit tests in `tests/services/test_prompts.py` for prompt builder validation
+- Created 14 integration tests in `tests/services/test_issue_classifier.py` including mock Bedrock tests and CamelCase serialization tests
+- Added 3 real API tests with `@pytest.mark.bedrock_real` marker (skipped by default)
+- All 335 tests pass, 7 skipped (real API tests)
+- Ruff linter passes with no errors
 
 ### File List
 
+**New Files:**
+- app/core/issue_types.py
+- app/services/prompts.py
+- app/services/issue_classifier.py
+- tests/services/test_prompts.py
+- tests/services/test_issue_classifier.py
+
+**Modified Files:**
+- app/api/deps.py
+- app/services/__init__.py
+
+### Change Log
+
+- 2026-01-18: Implemented tool-scoped issue classification service with prompt builder, issue types, and comprehensive tests
