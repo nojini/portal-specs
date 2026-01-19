@@ -1,6 +1,6 @@
 # Story 1.7: Session Respond Endpoint
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -72,44 +72,44 @@ So that **the system can help me**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Create session respond request schema** (AC: #1, #3, #5, #6)
-  - [ ] 1.1 Add `SessionRespondRequest` model to `app/schemas/session.py`
-  - [ ] 1.2 Define `session_id: str` field (required)
-  - [ ] 1.3 Define `tool: ToolType | None` field (optional, for context)
-  - [ ] 1.4 Define `answers: dict[str, str]` field (accumulated answers, default empty dict)
-  - [ ] 1.5 Define `latest_answer: str` field (required, the current user input)
-  - [ ] 1.6 Add Pydantic validator: `latest_answer` must be >= 10 characters for text inputs
-  - [ ] 1.7 Ensure model inherits from `CamelModel` for request body aliasing
+- [x] **Task 1: Create session respond request schema** (AC: #1, #3, #5, #6)
+  - [x] 1.1 Add `SessionRespondRequest` model to `app/schemas/session.py`
+  - [x] 1.2 Define `session_id: str` field (required)
+  - [x] 1.3 Define `tool: ToolType | None` field (optional, for context)
+  - [x] 1.4 Define `answers: dict[str, str]` field (accumulated answers, default empty dict)
+  - [x] 1.5 Define `latest_answer: str` field (required, the current user input)
+  - [x] 1.6 Add Pydantic validator: `latest_answer` must be >= 10 characters for text inputs
+  - [x] 1.7 Ensure model inherits from `CamelModel` for request body aliasing
 
-- [ ] **Task 2: Implement respond endpoint** (AC: #1, #2, #4)
-  - [ ] 2.1 Add `POST /api/session/respond` route to `app/api/routes/session.py`
-  - [ ] 2.2 Accept `SessionRespondRequest` body
-  - [ ] 2.3 Implement stub logic that echoes back sessionId
-  - [ ] 2.4 Implement tool selection handling: if previous step was tool_selection and latestAnswer is valid tool, transition to describe_issue step
-  - [ ] 2.5 Build appropriate InputSpec for next step based on current state
-  - [ ] 2.6 Build ProgressInfo reflecting updated position
-  - [ ] 2.7 Return SessionResponse with stub message acknowledging input
+- [x] **Task 2: Implement respond endpoint** (AC: #1, #2, #4)
+  - [x] 2.1 Add `POST /api/session/respond` route to `app/api/routes/session.py`
+  - [x] 2.2 Accept `SessionRespondRequest` body
+  - [x] 2.3 Implement stub logic that echoes back sessionId
+  - [x] 2.4 Implement tool selection handling: if previous step was tool_selection and latestAnswer is valid tool, transition to describe_issue step
+  - [x] 2.5 Build appropriate InputSpec for next step based on current state
+  - [x] 2.6 Build ProgressInfo reflecting updated position
+  - [x] 2.7 Return SessionResponse with stub message acknowledging input
 
-- [ ] **Task 3: Add validation error handling** (AC: #3, #6)
-  - [ ] 3.1 Return 422 with clear message if latestAnswer < 10 chars (for text inputs)
-  - [ ] 3.2 Return 422 with clear message if latestAnswer is empty/null
-  - [ ] 3.3 Ensure validation errors use standard FastAPI/Pydantic error format
+- [x] **Task 3: Add validation error handling** (AC: #3, #6)
+  - [x] 3.1 Return 422 with clear message if latestAnswer < 10 chars (for text inputs)
+  - [x] 3.2 Return 422 with clear message if latestAnswer is empty/null
+  - [x] 3.3 Ensure validation errors use standard FastAPI/Pydantic error format
 
-- [ ] **Task 4: Write comprehensive tests** (AC: #1, #2, #3, #4, #5, #6)
-  - [ ] 4.1 Create `tests/api/routes/test_session_respond.py`
-  - [ ] 4.2 Test valid respond returns updated session state
-  - [ ] 4.3 Test unknown sessionId still works (stateless)
-  - [ ] 4.4 Test latestAnswer < 10 chars returns 422
-  - [ ] 4.5 Test empty/null latestAnswer returns 422
-  - [ ] 4.6 Test tool selection answer transitions to describe_issue step
-  - [ ] 4.7 Test response uses camelCase keys
-  - [ ] 4.8 Test each valid tool selection works
-  - [ ] 4.9 Test progress info updates correctly
-  - [ ] 4.10 Test results array is present (empty for stub)
+- [x] **Task 4: Write comprehensive tests** (AC: #1, #2, #3, #4, #5, #6)
+  - [x] 4.1 Create `tests/api/routes/test_session_respond.py`
+  - [x] 4.2 Test valid respond returns updated session state
+  - [x] 4.3 Test unknown sessionId still works (stateless)
+  - [x] 4.4 Test latestAnswer < 10 chars returns 422
+  - [x] 4.5 Test empty/null latestAnswer returns 422
+  - [x] 4.6 Test tool selection answer transitions to describe_issue step
+  - [x] 4.7 Test response uses camelCase keys
+  - [x] 4.8 Test each valid tool selection works
+  - [x] 4.9 Test progress info updates correctly
+  - [x] 4.10 Test results array is present (empty for stub)
 
-- [ ] **Task 5: Update package exports** (AC: all)
-  - [ ] 5.1 Update `app/schemas/__init__.py` with SessionRespondRequest export
-  - [ ] 5.2 Verify session router is already registered (from 1.6)
+- [x] **Task 5: Update package exports** (AC: all)
+  - [x] 5.1 Update `app/schemas/__init__.py` with SessionRespondRequest export
+  - [x] 5.2 Verify session router is already registered (from 1.6)
 
 ---
 
@@ -605,11 +605,42 @@ The backend does NOT store session state:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A - No debug issues encountered
+
 ### Completion Notes List
 
+- Implemented `SessionRespondRequest` schema with all required fields and validators
+- Added `@field_validator` for whitespace-only validation on `latest_answer`
+- Created `POST /api/session/respond` endpoint with tool selection and issue description handling
+- Implemented case-insensitive tool selection with whitespace trimming
+- Added 10-character minimum validation for text inputs (issue description step)
+- Used HTTPException for 422 validation errors
+- All responses use CamelModel for automatic camelCase serialization
+- Added SessionRespondRequest to package exports
+- Tests follow red-green-refactor methodology
+- 42 new tests added (20 schema tests + 22 endpoint tests)
+- All 254 tests pass with no regressions
+
 ### File List
+
+**Modified:**
+- `app/schemas/session.py` - Added SessionRespondRequest model with field_validator
+- `app/schemas/__init__.py` - Added SessionRespondRequest export
+- `app/api/routes/session.py` - Added respond endpoint with tool selection and validation
+
+**New:**
+- `tests/schemas/test_session_respond_request.py` - 20 unit tests for schema
+- `tests/api/routes/test_session_respond.py` - 22 integration tests for endpoint
+
+---
+
+## Change Log
+
+| Date | Change | Author |
+|------|--------|--------|
+| 2026-01-18 | Implemented session respond endpoint per story requirements | Claude Opus 4.5 |
 
