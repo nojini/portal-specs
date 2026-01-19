@@ -63,7 +63,7 @@ development_status:
   2a-7-confluence-space-access-flow: review
   2a-8-mock-diagnostics-service: review
   2a-9-mock-servicenow-client: review
-  2a-10-not-sure-tool-classification: backlog
+  2a-10-not-sure-tool-classification: ready-for-dev
   2a-11-wire-session-ai-flow-resolution: backlog
   2a-12-e2e-journey-tests: backlog
   epic-2a-retrospective: optional
