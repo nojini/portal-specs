@@ -1,6 +1,6 @@
 # Story 4.5: Jira Diagnostics (Mock)
 
-Status: ready-for-dev
+Status: review
 
 ---
 
