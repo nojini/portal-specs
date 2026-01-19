@@ -1,6 +1,6 @@
 # Story 2b.4: Dynamic Input Rendering
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -55,35 +55,35 @@ So that **I can answer questions in the appropriate format**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Extend ApiInputRenderer for dropdown select** (AC: #2)
-  - [ ] 1.1 Add select type rendering using Radix Select component
-  - [ ] 1.2 Populate options from InputSpec.options
-  - [ ] 1.3 Call onSubmit with selected value
+- [x] **Task 1: Extend ApiInputRenderer for dropdown select** (AC: #2)
+  - [x] 1.1 Add select type rendering using Radix Select component
+  - [x] 1.2 Populate options from InputSpec.options
+  - [x] 1.3 Call onSubmit with selected value
 
-- [ ] **Task 2: Add multi-select input type** (AC: #4)
-  - [ ] 2.1 Create checkbox group for multi-select type
-  - [ ] 2.2 Track selected values as array
-  - [ ] 2.3 Submit comma-separated or JSON array of values
+- [x] **Task 2: Add multi-select input type** (AC: #4)
+  - [x] 2.1 Create checkbox group for multi-select type (fieldset/legend)
+  - [x] 2.2 Track selected values as array
+  - [x] 2.3 Submit comma-separated values
 
-- [ ] **Task 3: Add required field validation** (AC: #5)
-  - [ ] 3.1 Check `input.required` prop before submission
-  - [ ] 3.2 Display validation message when required field is empty
-  - [ ] 3.3 Disable submit button until valid
+- [x] **Task 3: Add required field validation** (AC: #5)
+  - [x] 3.1 Check `input.required` prop before submission
+  - [x] 3.2 Display validation message when required field is empty
+  - [x] 3.3 Disable submit button until valid
 
-- [ ] **Task 4: Add Skip option for optional fields** (AC: #6)
-  - [ ] 4.1 Show "Skip" button when input.required is false
-  - [ ] 4.2 Submit null/empty value when Skip clicked
-  - [ ] 4.3 Style Skip button as secondary action
+- [x] **Task 4: Add Skip option for optional fields** (AC: #6)
+  - [x] 4.1 Show "Skip" button when input.required is false
+  - [x] 4.2 Submit empty string when Skip clicked
+  - [x] 4.3 Style Skip button as ghost/secondary action
 
-- [ ] **Task 5: Write tests** (AC: all)
-  - [ ] 5.1 Test dropdown select renders and submits
-  - [ ] 5.2 Test multi-select with checkbox behavior
-  - [ ] 5.3 Test required field validation blocks submission
-  - [ ] 5.4 Test Skip button for optional fields
+- [x] **Task 5: Write tests** (AC: all)
+  - [x] 5.1 Test dropdown select renders and submits (4 tests)
+  - [x] 5.2 Test multi-select with checkbox behavior (3 tests)
+  - [x] 5.3 Test required field validation blocks submission (2 tests)
+  - [x] 5.4 Test Skip button for optional fields (3 tests)
 
-- [ ] **Task 6: Verify and finalize** (AC: all)
-  - [ ] 6.1 Run lint/typecheck - ensure passes
-  - [ ] 6.2 Run tests - ensure no regressions
+- [x] **Task 6: Verify and finalize** (AC: all)
+  - [x] 6.1 Run lint/typecheck - passes
+  - [x] 6.2 Run tests - 121 tests pass
 
 ---
 
@@ -148,10 +148,33 @@ Epic 2b belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A
+
 ### Completion Notes List
 
+- Extended ApiInputRenderer to differentiate select (dropdown) from radio (buttons)
+- Added multi-select with native checkboxes using fieldset/legend for accessibility
+- Added required field validation with error messages and disabled submit button
+- Added Skip button for optional fields (required=false)
+- Updated ApiChatPanel tests to use radio type for tool selection tests
+- All 6 acceptance criteria verified:
+  - AC1: Text input renders with label and placeholder
+  - AC2: Select type renders as Radix dropdown component
+  - AC3: Radio type renders as styled buttons (existing behavior)
+  - AC4: Multi-select renders checkboxes with comma-separated submission
+  - AC5: Required fields disable submit and show validation errors
+  - AC6: Optional fields show Skip button and allow empty submission
+- Total tests: 121 (20 ApiInputRenderer + 9 ApiChatPanel + existing)
+
 ### File List
+
+- src/components/api/ApiInputRenderer/ApiInputRenderer.tsx (modified)
+- src/components/api/ApiInputRenderer/ApiInputRenderer.styles.ts (modified)
+- src/components/api/ApiInputRenderer/ApiInputRenderer.test.tsx (modified)
+- src/components/api/ApiChatPanel/ApiChatPanel.test.tsx (modified)
+- src/components/api/ApiChatPanel/ApiChatPanel.styles.ts (modified - formatting)
+- src/components/api/ApiChatPanel/ApiChatPanel.tsx (modified - formatting)
