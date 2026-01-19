@@ -1,6 +1,6 @@
 # Story 5.1: Mock Jira Align Adapter
 
-Status: ready-for-dev
+Status: review
 
 ---
 
