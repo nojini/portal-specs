@@ -1,6 +1,6 @@
 # Story 5.3: AI Classification for Jira Align
 
-Status: ready-for-dev
+Status: review
 
 ---
 
