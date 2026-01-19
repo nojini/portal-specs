@@ -1,6 +1,6 @@
 # Story 2b.3: Tool Selection Integration
 
-Status: ready-for-dev
+Status: review
 
 ---
 
@@ -37,34 +37,34 @@ So that **the system routes me to the right flow**.
 
 ## Tasks / Subtasks
 
-- [ ] **Task 1: Integrate useApiSession hook into app** (AC: #1)
-  - [ ] 1.1 Create or update main page component to use useApiSession
-  - [ ] 1.2 Display loading state while initializing session
-  - [ ] 1.3 Display error state if session fails to start
+- [x] **Task 1: Integrate useApiSession hook into app** (AC: #1)
+  - [x] 1.1 Create ApiChatPanel component using useApiSession
+  - [x] 1.2 Display loading state while initializing session
+  - [x] 1.3 Display error state if session fails to start
 
-- [ ] **Task 2: Render tool selection from API response** (AC: #1, #2)
-  - [ ] 2.1 Parse `input` field from SessionResponse
-  - [ ] 2.2 Render button options for tool selection
-  - [ ] 2.3 Style buttons to match existing UI patterns
+- [x] **Task 2: Render tool selection from API response** (AC: #1, #2)
+  - [x] 2.1 Parse `input` field from SessionResponse in ApiInputRenderer
+  - [x] 2.2 Render button options for select/radio types
+  - [x] 2.3 Style buttons using tailwind-variants
 
-- [ ] **Task 3: Handle tool selection submission** (AC: #2, #3)
-  - [ ] 3.1 Call respond() from useApiSession on selection
-  - [ ] 3.2 Update UI with next prompt from response
-  - [ ] 3.3 Handle "Not sure" selection flow
+- [x] **Task 3: Handle tool selection submission** (AC: #2, #3)
+  - [x] 3.1 Call respond() from useApiSession on button click
+  - [x] 3.2 Update UI with next prompt from response (AnimatePresence)
+  - [x] 3.3 Handle "Not sure" selection flow (text input rendered)
 
-- [ ] **Task 4: Display next input based on response** (AC: #2, #3)
-  - [ ] 4.1 Handle text input type for issue description
-  - [ ] 4.2 Handle button input type for subsequent selections
-  - [ ] 4.3 Show loading state during respond call
+- [x] **Task 4: Display next input based on response** (AC: #2, #3)
+  - [x] 4.1 Handle text input type for issue description (textarea)
+  - [x] 4.2 Handle button input type for subsequent selections
+  - [x] 4.3 Show loading state during respond call
 
-- [ ] **Task 5: Write tests** (AC: all)
-  - [ ] 5.1 Test fresh session displays tool selection
-  - [ ] 5.2 Test tool selection calls respond
-  - [ ] 5.3 Test "Not sure" shows text input
+- [x] **Task 5: Write tests** (AC: all)
+  - [x] 5.1 Test fresh session displays tool selection (9 ApiChatPanel tests)
+  - [x] 5.2 Test tool selection calls respond
+  - [x] 5.3 Test "Not sure" shows text input (9 ApiInputRenderer tests)
 
-- [ ] **Task 6: Verify and finalize** (AC: all)
-  - [ ] 6.1 Run lint/typecheck - ensure passes
-  - [ ] 6.2 Run tests - ensure no regressions
+- [x] **Task 6: Verify and finalize** (AC: all)
+  - [x] 6.1 Run lint/typecheck - ensure passes
+  - [x] 6.2 Run tests - ensure no regressions (110 tests pass)
 
 ---
 
@@ -133,11 +133,34 @@ Epic 2b belongs to TOOLS-377:
 
 ### Agent Model Used
 
-{{agent_model_name_version}}
+Claude Opus 4.5 (claude-opus-4-5-20251101)
 
 ### Debug Log References
 
+N/A - no debug logs required
+
 ### Completion Notes List
 
+- Implemented ApiInputRenderer component to render InputSpec from API responses (select/text types)
+- Implemented ApiChatPanel component that consumes useApiSession hook for full session lifecycle
+- Used tailwind-variants for styling consistency across components
+- Added Framer Motion (motion/react) animations for smooth transitions between prompts
+- All 3 acceptance criteria verified:
+  - AC1: Fresh session displays tool selection from POST /api/session/start response
+  - AC2: Tool selection calls POST /api/session/respond and displays next prompt
+  - AC3: "Not sure" selection leads to text input for issue description
+- Total test count: 110 tests (9 ApiChatPanel + 9 ApiInputRenderer + existing tests)
+- TypeScript strict mode compliant
+- Biome linting passes
+
 ### File List
+
+- src/components/api/ApiInputRenderer/ApiInputRenderer.tsx (new)
+- src/components/api/ApiInputRenderer/ApiInputRenderer.styles.ts (new)
+- src/components/api/ApiInputRenderer/ApiInputRenderer.test.tsx (new)
+- src/components/api/ApiInputRenderer/index.ts (new)
+- src/components/api/ApiChatPanel/ApiChatPanel.tsx (new)
+- src/components/api/ApiChatPanel/ApiChatPanel.styles.ts (new)
+- src/components/api/ApiChatPanel/ApiChatPanel.test.tsx (new)
+- src/components/api/ApiChatPanel/index.ts (new)
 

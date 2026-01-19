@@ -72,7 +72,7 @@ development_status:
   epic-2b: in-progress
   2b-1-api-client-setup-with-orval: review
   2b-2-session-state-management: review
-  2b-3-tool-selection-integration: ready-for-dev
+  2b-3-tool-selection-integration: review
   2b-4-dynamic-input-rendering: backlog
   2b-5-results-panel-with-live-status: backlog
   2b-6-input-validation-10-char-minimum: backlog
