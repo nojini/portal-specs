@@ -1,6 +1,6 @@
 # Story 5.4: Jira Align Flow Definitions
 
-Status: ready-for-dev
+Status: review
 
 ---
 
