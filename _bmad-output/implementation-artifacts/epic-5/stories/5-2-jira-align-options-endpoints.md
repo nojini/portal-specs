@@ -1,6 +1,6 @@
 # Story 5.2: Jira Align Options Endpoints
 
-Status: ready-for-dev
+Status: review
 
 ---
 
